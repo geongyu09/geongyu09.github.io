@@ -91,7 +91,7 @@ export default function LogPageView() {
                     key={year}
                     id={`year-${year}`}
                     className={cn(
-                      'grid grid-cols-1 md:grid-cols-[156px_1fr] gap-s-4 md:gap-s-7 py-s-6 md:py-s-7 scroll-mt-[80px]',
+                      'grid grid-cols-1 md:grid-cols-[156px_1fr] gap-s-4 md:gap-s-7 py-s-7 md:py-s-9 scroll-mt-[80px]',
                       idx > 0 && 'border-t border-ink-200',
                     )}
                   >
@@ -113,7 +113,7 @@ export default function LogPageView() {
                       </div>
                     </div>
 
-                    <div className="flex flex-col min-w-0 divide-y divide-ink-200 [&>*]:py-s-5 [&>*:first-child]:pt-0 [&>*:last-child]:pb-0">
+                    <div className="flex flex-col min-w-0 divide-y divide-ink-200 [&>*]:py-s-6 md:[&>*]:py-s-7 [&>*:first-child]:pt-0 [&>*:last-child]:pb-0">
                       {hasGitHub && (
                         <div className="min-w-0">
                           <Eyebrow className="mb-s-3 flex items-center gap-s-2 text-[14px] text-ink-900">
