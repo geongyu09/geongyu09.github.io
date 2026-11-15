@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
 3:I[96052,["/_next/static/chunks/2b39pi_nri-9h.js","/_next/static/chunks/0-bo1z8dc7uf_.js","/_next/static/chunks/34iae2jfbhq_5.js","/_next/static/chunks/14mrh2-p_w84d.js","/_next/static/chunks/0th6pf_hj8dk1.js","/_next/static/chunks/1erofsd2o29uh.js"],"default"]
-f:I[97367,["/_next/static/chunks/2b39pi_nri-9h.js","/_next/static/chunks/0-bo1z8dc7uf_.js","/_next/static/chunks/34iae2jfbhq_5.js","/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
-10:"$Sreact.suspense"
-2:T6a2,{"@context":"https://schema.org","@type":"CollectionPage","@id":"https://geongyu09.github.io/posts/react/","url":"https://geongyu09.github.io/posts/react/","name":"#react 글 목록","description":"'react' 태그가 달린 박건규의 기술 글 8편을 모았습니다.","inLanguage":"ko-KR","isPartOf":{"@id":"https://geongyu09.github.io/#website"},"about":{"@id":"https://geongyu09.github.io/#blog"},"mainEntity":{"@type":"ItemList","numberOfItems":8,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://geongyu09.github.io/post/workersUserFeedback/","name":"[knot] Workers로 CSR의 한계를 넘어보자"},{"@type":"ListItem","position":2,"url":"https://geongyu09.github.io/post/liftingStateUpParadox/","name":"상태 끌어올리기의 역설"},{"@type":"ListItem","position":3,"url":"https://geongyu09.github.io/post/wootecoLevel2Week1To4Review/","name":"[회고] 우아한테크코스 Level 2 1~4주차 회고"},{"@type":"ListItem","position":4,"url":"https://geongyu09.github.io/post/appLikeWeb/","name":"웹을 앱처럼 만들어 보자!"},{"@type":"ListItem","position":5,"url":"https://geongyu09.github.io/post/webviewThreeWayHandshake/","name":"웹뷰 브리지 라이브러리 개발 기록"},{"@type":"ListItem","position":6,"url":"https://geongyu09.github.io/post/reactSsr/","name":"React를 사용해 SSR을 구현해보자!"},{"@type":"ListItem","position":7,"url":"https://geongyu09.github.io/post/withoutWebpack/","name":"CRA 없이 React 프로젝트 구성하기: 웹팩과 바벨 설정부터 SSR 준비까지"},{"@type":"ListItem","position":8,"url":"https://geongyu09.github.io/post/blogModal/","name":"[블로그] 모달 관리에 관한 고민점들"}]}}4:T649a,
+10:I[97367,["/_next/static/chunks/2b39pi_nri-9h.js","/_next/static/chunks/0-bo1z8dc7uf_.js","/_next/static/chunks/34iae2jfbhq_5.js","/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
+11:"$Sreact.suspense"
+2:T741,{"@context":"https://schema.org","@type":"CollectionPage","@id":"https://geongyu09.github.io/posts/react/","url":"https://geongyu09.github.io/posts/react/","name":"#react 글 목록","description":"'react' 태그가 달린 박건규의 기술 글 9편을 모았습니다.","inLanguage":"ko-KR","isPartOf":{"@id":"https://geongyu09.github.io/#website"},"about":{"@id":"https://geongyu09.github.io/#blog"},"mainEntity":{"@type":"ItemList","numberOfItems":9,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://geongyu09.github.io/post/workersUserFeedback/","name":"[knot] Workers로 CSR의 한계를 넘어보자"},{"@type":"ListItem","position":2,"url":"https://geongyu09.github.io/post/keyOpenSource/","name":"key 하나로 시작한 첫 오픈소스 기여, suspensive"},{"@type":"ListItem","position":3,"url":"https://geongyu09.github.io/post/liftingStateUpParadox/","name":"상태 끌어올리기의 역설"},{"@type":"ListItem","position":4,"url":"https://geongyu09.github.io/post/wootecoLevel2Week1To4Review/","name":"[회고] 우아한테크코스 Level 2 1~4주차 회고"},{"@type":"ListItem","position":5,"url":"https://geongyu09.github.io/post/appLikeWeb/","name":"웹을 앱처럼 만들어 보자!"},{"@type":"ListItem","position":6,"url":"https://geongyu09.github.io/post/webviewThreeWayHandshake/","name":"웹뷰 브리지 라이브러리 개발 기록"},{"@type":"ListItem","position":7,"url":"https://geongyu09.github.io/post/reactSsr/","name":"React를 사용해 SSR을 구현해보자!"},{"@type":"ListItem","position":8,"url":"https://geongyu09.github.io/post/withoutWebpack/","name":"CRA 없이 React 프로젝트 구성하기: 웹팩과 바벨 설정부터 SSR 준비까지"},{"@type":"ListItem","position":9,"url":"https://geongyu09.github.io/post/blogModal/","name":"[블로그] 모달 관리에 관한 고민점들"}]}}4:T649a,
 ![Knot 서비스 소개 페이지의 첫 화면](/assets/blog/workersUserFeedback/knot.webp)
 
 # 팀원들이 사용자 피드백을 쉽게 확인할 수 있도록 하고 싶었다
@@ -357,7 +357,172 @@ Workers를 사용해 기존 서비스의 서버와 DB를 변경하지 않고 사
 팀원들과 논의하고 일정을 맞추면서 내가 해결할 수 있는 범위도 넓히면 다른 팀원이 맡은 업무에 집중하도록 도울 수 있다고 생각했다. 팀원들이 각자 문제를 정의하고 해결 방향을 정하는 데 필요한 정보를 제공하고 싶어 피드백을 저장한 뒤 불편이 발생한 맥락과 반복 횟수, 원문을 함께 정리했다.
 
 프론트엔드 개발자로서 브라우저에서 실행할 코드를 작성해 왔지만, 이번에는 토큰을 보관하고 외부 API를 호출할 서버 로직까지 필요했다. Workers의 실행 방식과 요청 처리, 정적 파일 라우팅, 비밀값 관리를 배우면서 내가 알고 있던 JavaScript로 필요한 기능을 직접 구현할 수 있었다. 주어진 상황에서 팀의 문제를 해결하려면 직군의 경계 밖에 있는 기술도 배우고 적용할 수 있는 역량이 필요하다고 느꼈다.
-5:T50d4,
+5:T4791,
+# key 하나로 시작한 첫 오픈소스 기여, suspensive
+
+## 로딩과 에러 처리를 모듈 안에 묶으려고 suspensive를 사용했다
+
+suspensive는 토스가 만든 React 라이브러리로, Suspense와 ErrorBoundary를 선언적으로 사용할 수 있게 도와준다. `<Suspense>`와 `<ErrorBoundary>` 컴포넌트를 제공하며, 컴포넌트를 인자로 받아 로딩과 에러 처리가 붙은 새 컴포넌트를 반환하는 고차 컴포넌트(Higher-Order Component, HOC) 방식의 `Suspense.with()`와 `ErrorBoundary.with()`도 제공한다.
+
+Suspense를 사용하는 컴포넌트는 데이터를 기다리는 동안 Promise를 던지고 조회에 실패하면 에러를 던지기 때문에, 부모가 `Suspense`와 `ErrorBoundary`로 감싸야 로딩 화면과 에러 화면을 표시할 수 있다. 모듈을 재사용할 때마다 로딩과 에러 처리를 부모에게 넘기는 방식이 불편했는데, 매번 Suspense로 감싸야 한다면 모듈이 내부에서 Promise나 에러를 던진다는 동작을 사용하는 쪽이 알고 있어야 한다고 생각했기 때문이다. 그래서 `Suspense.with()`로 모듈 단위에 로딩과 에러 처리를 묶어 컴포넌트 본문의 로직과 분리하는 방향으로 suspensive를 사용했다.
+
+## key를 넣다가 버그를 발견했다
+
+산결 리뉴얼 앱에서 화면 아래에 펼쳐지는 바텀시트를 만들고 있었다. 섹션 단위의 큰 컴포넌트들을 차례로 넘겨 볼 수 있도록 캐로셀을 직접 구현했고, 컴포넌트 배열을 인자로 받아 순서대로 렌더하도록 했다.
+
+![왼쪽은 기상 정보와 산행 복장 섹션을 캐로셀로 보여 주는 2025년 산결 앱의 바텀시트, 오른쪽은 코스 사진을 캐로셀로 보여 주는 현재 산결 앱의 바텀시트](/assets/blog/keyOpenSource/bottom-sheet-carousel-compare.png)
+
+각 섹션에서는 화면에 필요한 데이터를 조회했다. 데이터 조회가 끝나기 전까지 대체 화면을 표시하는 React의 Suspense를 함께 사용했는데, 당시에는 조회 결과를 렌더하는 `SuspenseQuery`와 컴포넌트를 Suspense로 감싸는 suspensive의 `Suspense.with()`를 사용했다. 섹션마다 `Suspense.with()`를 호출해 반환받은 컴포넌트를 배열에 넣었다. 섹션을 배열에 넣는 코드는 다음과 같이 작성했다.
+
+```tsx
+// 섹션마다 Suspense.with()로 대체 화면을 지정하고, 안에서 SuspenseQuery로 조회 결과를 렌더한다.
+const WeatherSection = Suspense.with({ fallback: <WeatherSkeleton /> }, () => (
+  <SuspenseQuery {...weatherQueryOptions()}>
+    {({ data }) => <Weather data={data} />}
+  </SuspenseQuery>
+))
+
+const GearSection = Suspense.with({ fallback: <GearSkeleton /> }, () => (
+  <SuspenseQuery {...gearQueryOptions()}>
+    {({ data }) => <Gear data={data} />}
+  </SuspenseQuery>
+))
+
+// 캐로셀은 컴포넌트 배열을 받아 순서대로 렌더한다.
+<Carousel items={[<WeatherSection />, <GearSection />]} />
+```
+
+배열에 넣자 각 요소를 구별하는 `key`가 필요하다는 린트 에러가 떴는데 `key`를 추가했더니 이번에는 문자열을 `never` 타입에 할당할 수 없다는 타입 에러가 떴다. 배열에서 요구하는 `key`를 넣을 수 없는 상황을 줄이면 다음과 같다.
+
+```tsx
+// props가 없는 컴포넌트를 Suspense로 감싼다.
+const Wrapped = Suspense.with({ fallback: null }, () => <></>)
+
+// 배열 요소를 구별할 key를 넣으면 타입 에러가 발생한다.
+const list = [<Wrapped key="a" />, <Wrapped key="b" />]
+// Type 'string' is not assignable to type 'never'.
+```
+
+에러를 보자마자 suspensive의 타입 선언을 살펴봐야겠다고 느꼈다. React에서 사용하는 `key`를 추가한 코드라서 우선 `Suspense.with()`로 반환받은 컴포넌트의 타입을 확인하기로 했다.
+
+## 생각보다 어렵지 않아 보이는데?
+
+suspensive 코드를 직접 찾아보니 `with`의 타입 매개변수 `TProps`에 기본값으로 지정된 `Record<string, never>`가 원인이었다. `Record`는 키와 값의 타입을 지정하는 TypeScript 유틸리티 타입으로, `Record<string, never>`를 사용하면 문자열 키의 값에 어떤 값도 할당할 수 없게 된다. 따라서 문자열 키에 포함되는 `key`에도 문자열을 넣을 수 없었다.
+
+컴포넌트를 받아 새로운 컴포넌트를 반환하는 고차 컴포넌트(Higher-Order Component, HOC)의 타입 기본값을 수정하면 해결할 수 있겠다고 생각했다. 수정할 내용이 적어 보여서 이번 기회에 한번 오픈소스에 기여해 보고 싶었다. 처음 적용한 변경은 다음과 같다.
+
+```tsx
+// 변경 전에는 모든 문자열 키의 값을 never로 제한했다.
+Record<string, never>
+// 변경 후에는 선언할 키를 never로 지정했다.
+Record<never, never>
+```
+
+`Suspense`, `ErrorBoundary`, `ErrorBoundaryGroup`, `Delay`, `ClientOnly` 다섯 컴포넌트에서 기본값을 수정했다. 각 컴포넌트의 `*.test-d.tsx` 파일에 타입 검사 결과를 확인하는 테스트도 추가했고 다음 배포에서 수정 버전을 올리도록 `@suspensive/react`의 patch changeset도 작성했다.
+오픈소스 기여가 처음이라 익숙하지 않아서 AI의 도움을 많이 받았다. 본문은 어떻게 작성해야 하는지, 기여 절차는 어떻게 되는지 같은 것을 AI에게 물어보면서 2026-08-24에 PR #1981을 올렸고 답변을 받기까지 2주에서 3주 정도 기다렸다. 당시에는 HOC 타입의 `string`을 `never`로 바꾼 정도여도 필요한 코드를 고쳤으니 나쁘지 않게 했다고 생각했다.
+
+## "Good catch, thanks!"
+
+![메인테이너가 PR에 승인을 권장하며 “Good catch, thanks!”라고 남긴 리뷰 댓글](/assets/blog/keyOpenSource/maintainer-approve-comment.png)
+
+PR을 올리고 2주 뒤에 프로젝트를 관리하는 메인테이너가 변경을 승인하며 “Good catch, thanks! 👀🦅”라고 적어 주었다. [승인 리뷰](https://github.com/toss/suspensive/pull/1981#pullrequestreview-5138843797)를 받은 당일에는 너무나도 신이 났던 기억이 있다. 메인테이너의 리뷰와 함께 확인한 Copilot 리뷰에는 다섯 컴포넌트에 공통으로 적용되는 지적이 있었다.
+
+React 엘리먼트를 태그 형태로 작성하는 JSX(JavaScript XML)에서는 임의의 속성을 넣으면 타입 에러가 발생했지만 컴포넌트를 함수로 직접 호출하거나 컴포넌트의 속성 타입을 추출해 값을 할당하면 같은 속성도 허용됐다. 내가 추가한 타입 테스트는 JSX만 다뤘기 때문에 JSX 밖의 사용 방법을 놓쳤다. [Copilot 댓글](https://github.com/toss/suspensive/pull/1981#discussion_r3955489458)에서는 선택적인 `key` 속성을 포함하는 React의 `Attributes` 타입을 검토하고 직접 호출 및 속성 타입 할당에 대한 테스트를 추가하자고 제안했다.
+
+메인테이너는 이어서 [react-error-boundary의 구현을 참고할지 제안하는 댓글](https://github.com/toss/suspensive/pull/1981#discussion_r3955555224)에 나를 언급했다. `key` 에러를 고치려던 수정에서 다른 호출 방법까지 검토하는 모습을 보며 정말 실력자라는 생각이 들었다. 나는 아직 멀었다고 느꼈고 비슷한 통찰력을 갖추려면 오랜 시간 코드를 읽고 검증해야겠다고 생각했다.
+
+## 오픈 소스에서 주체성 갖기
+
+![메인테이너가 react-error-boundary 구현을 참고할지 “Do we should refer”라고 제안하며 나를 언급한 PR 댓글](/assets/blog/keyOpenSource/maintainer-we-comment.png)
+
+구현을 참고하자는 댓글에서 처음 눈에 들어온 단어는 “We”였다. 처음 이 리뷰를 보았을 때에는 이어지는 말로 미루어 “We”가 가리키는 사람들이 코드를 수정할 수 있는 사람들이어야 한다고 생각했다. 그래서 메인테이너들끼리 방향을 결정하는 말로 받아들였고 프로젝트를 관리하는 사람들만의 결정에 내가 불린 듯한 권위적인 뉘앙스를 느꼈었다.
+
+하지만 오픈소스 기여 경험이 있는 지인과 이야기를 나누면서 댓글을 다르게 읽게 됐다. "We"가 가리키는 말은 나와 메인테이너를 포함해 코드에 관여하는 모두를 주인으로 놓고 우리 함께 결정하자는 제안으로 받아들일 수 있었다. 메인테이너의 의도를 직접 물어본 적은 없지만 같은 위치에서 의견과 조언을 건네는 표현으로 읽으니 너무나 감격스러웠다. 오픈소스에서는 모두가 코드의 주인이며, 주인으로서 주체성을 가지고 더 나은 코드를 작성하기 위해서 함께 논의하자는 스탠스로 대화할 수 있구나 싶었다.
+
+답변할 때도 내 의견과 판단의 근거를 함께 적기로 했고 제안한 구현을 직접 확인해 보고 변경 범위를 어떻게 나누면 좋을지 의견을 썼다. 나도 다른 사람의 코드를 리뷰할 때 “우리가 이렇게 바꾸는 게 맞을까?”처럼 상대를 함께 결정할 사람으로 대하고 싶다.
+
+## 정말 forwardRef로 바꿔야 할까?
+
+리뷰어가 지적한 것은 JSX에서는 임의의 속성이 타입 에러가 되지만 컴포넌트를 직접 호출하거나 속성 타입을 할당하면 같은 속성이 허용되는데, 내가 추가한 타입 테스트는 JSX만 다뤘다는 점이다. 이런 지적을 이해하려면 처음 변경한 `Record<never, never>`부터 다시 살펴봐야 했다. 키가 `never`이면 선언할 속성이 없어서 TypeScript의 빈 객체 타입인 `{}`로 줄어든다. `{}`를 속성을 전혀 허용하지 않는 타입으로 생각했지만, 처음 시도한 구현에서는 JSX와 직접 호출의 타입 검사 결과가 달랐다. 놓친 사용 방법을 확인하기 위해 JSX와 비-JSX 코드를 함께 살펴봤다.
+
+```tsx
+import type { ComponentProps } from 'react'
+
+// Record<never, never>로 기본값을 수정한 구현을 사용한다.
+const Wrapped = Suspense.with({ fallback: null }, () => <></>)
+
+// JSX에서는 임의의 속성이 거부된다.
+const element = <Wrapped foo="bar" />
+
+// 직접 호출과 props 타입 할당에서는 같은 속성이 허용된다.
+Wrapped({ foo: 'bar' })
+const props: ComponentProps<typeof Wrapped> = { foo: 'bar' }
+```
+
+`ComponentProps<typeof Wrapped>`를 사용하면 `Wrapped`에 전달할 속성의 타입을 추출할 수 있다. 나는 태그 형태의 코드만 테스트했기 때문에 함수 호출과 타입 할당에서도 임의의 속성을 거부하는지 확인하지 못했다. `Attributes`처럼 알려진 선택적 속성이 있는 타입을 기본값으로 사용하면서 허용되지 않아야 하는 사용 방법까지 테스트할 필요가 있었다.
+
+메인테이너가 참고하자고 제안한 `withErrorBoundary()`에서는 내부 컴포넌트로 `ref`를 전달하도록 구현돼 있었다. `ref`를 사용하면 부모 컴포넌트에서 내부의 화면 요소 등에 접근할 수 있고 연결된 값은 `ref.current`에서 확인할 수 있다. `forwardRef()`를 호출하면 `props`와 `ref`를 인자로 받는 렌더 함수를 바탕으로 컴포넌트가 반환된다. React 18에서도 감싼 컴포넌트 안으로 `ref`를 전달하려면 이런 처리가 필요했다.
+
+그래서 `forwardRef<ComponentRef<TComponent>, ComponentProps<TComponent>>()`를 사용하는 구현을 시험했다. `ComponentRef`로 내부 컴포넌트에서 받을 참조의 타입을 지정했고 `ComponentProps`로 속성 타입을 지정했다. 렌더 함수에서는 `createElement(Component, { ...props, ref })`를 호출해 내부 컴포넌트에 속성과 `ref`를 전달했다. [withErrorBoundary 구현](https://github.com/bvaughn/react-error-boundary/blob/main/lib/utils/withErrorBoundary.ts)도 이런 전달 방법을 사용하는 참고 자료였다.
+
+타입 선언뿐 아니라 렌더한 뒤의 결과도 확인하려고 React 렌더러인 `react-dom`의 18.3.1과 19.2.6을 직접 설치했다. [PR 답글](https://github.com/toss/suspensive/pull/1981#discussion_r3958255128)에 적은 비교 결과는 다음과 같다.
+
+| | 현재 구현 | forwardRef 구현 |
+|---|---|---|
+| React 18 | `ref.current === null` + 경고 | 정상 연결 |
+| React 19 | 정상 연결 | 정상 연결 |
+
+기존 구현에서는 감싼 컴포넌트의 속성에서 `ref` 타입을 추론하므로 `ref`를 넣어도 타입 에러가 발생하지 않았지만 React 18에서 렌더하면 `ref.current`가 `null`이고 함수 컴포넌트에는 ref를 줄 수 없다는 경고가 발생했다. 타입 검사는 통과하지만 실행 결과가 달랐던 예제도 답글에 적었다.
+
+```tsx
+import { createRef, forwardRef } from 'react'
+
+// 내부 div에 ref를 연결할 수 있는 컴포넌트를 만든다.
+const Inner = forwardRef<HTMLDivElement, { text: string }>(({ text }, ref) => <div ref={ref}>{text}</div>)
+const WrappedInner = Suspense.with({ fallback: null }, Inner)
+const ref = createRef<HTMLDivElement>()
+
+// 타입 에러는 없지만 React 18에서 렌더하면 ref.current가 null이다.
+const el = <WrappedInner ref={ref} text="t" />
+```
+
+React 19에서는 `ref`를 일반 속성으로 전달할 수 있어서 기존 구현으로도 정상 연결됐고 `forwardRef()`를 사용한 구현에서는 React 18과 19 모두 연결됐다. 나는 두 버전의 실행 결과를 답글에 적고 변경 방향을 제안했다.
+
+라이브러리의 설계 결정을 깊이 알지 못해서 React 18의 ref 미전달을 버그라고 확정하기는 어려웠다. 다만 `^18 || ^19`를 지원한다고 명시한 라이브러리에서 버전에 따라 연결 여부가 달라지면 사용자가 혼란스러울 수 있다고 판단했다. 시험한 `forwardRef` 구현으로 변경하면 ref 전달뿐 아니라 `key` 문제와 비-JSX 호출의 속성 제한도 함께 해결할 수 있었다.
+
+한꺼번에 수정하기에는 기존 PR보다 변경 범위가 커져서 이번 PR에서는 기본값을 `Attributes`로 수정하고 비-JSX 코드의 잘못된 사용을 거부하는 테스트를 추가하자고 제안했다. 후속 PR에서는 다섯 컴포넌트의 `with`를 `forwardRef` 기반으로 변경하고 React 18과 19 양쪽에 ref 전달 테스트를 추가하는 방향으로 의견을 썼다. 한 PR에서 모두 수정하는 편이 낫다면 그렇게 진행할 수 있다는 말도 덧붙였다.
+
+## 18에서는 안 되고 19에서는 되는 라이브러리
+
+`@suspensive/react`의 `package.json`을 보면 `peerDependencies`에 `"react": "^18 || ^19"`가 적혀 있어서 React 18부터 19까지 지원한다는 것을 알 수 있다.
+
+![GitHub에서 본 @suspensive/react의 package.json으로, peerDependencies에 "react": "^18 || ^19"가 강조되어 있는 화면](/assets/blog/keyOpenSource/suspensive-react-peer-dependencies.png)
+
+하지만 `ref`를 전달하는 방법은 버전에 따라 달랐다. [React 공식 문서](https://react.dev/reference/react/forwardRef)에서는 React 19부터 `ref`를 속성으로 전달할 수 있어서 `forwardRef()`가 필요하지 않다고 안내한다.
+
+![React 공식 문서의 forwardRef 페이지 상단에 “In React 19, forwardRef is no longer necessary. Pass ref as a prop instead.”라는 Deprecated 안내가 표시된 화면](/assets/blog/keyOpenSource/react-docs-forwardref-deprecated.png)
+
+그래서 React 19의 작성 방법만 보고 구현을 검토하면 React 18의 실행 결과를 놓칠 수 있었다.
+
+내가 사용하는 버전에서 타입 에러가 사라졌다는 사실만으로 수정이 끝났다고 판단해서는 안 됐다. 라이브러리에서 지원한다고 명시한 버전이라면 사용자가 같은 기능을 기대할 수 있어야 한다고 생각했고 버전에 따라 ref가 전달됐다가 전달되지 않는 상태는 개선할 필요가 있다고 느꼈다.
+
+라이브러리를 사용할 프로젝트에서 함께 설치해야 하는 패키지의 지원 버전 범위는 `package.json`의 `peerDependencies`에 적혀 있다. 앞으로 라이브러리의 PR을 작성하기 전에는 지원 범위부터 확인하려 하며 지원 범위를 확인한 뒤에는 각 버전에서 코드를 실행해 같은 결과가 나오는지 검사해야 한다. 사용자가 선택한 지원 버전에서도 같은 동작을 제공해야 한다는 책임을 이번 검증에서 배웠다. 또 현재 테스트 코드가 React 19 기준으로만 작성돼 있어서 React 18에서의 동작은 테스트로 확인되지 않는다는 것도 발견했고, 다음에는 React 18에서도 테스트가 실행되도록 기여해 보려 한다.
+
+## 오픈소스에서 어떤 마음과 시각을 가져야 하는지 배운 첫 기여
+
+이번 오픈소스 기여가 내게는 정말 좋은 성장의 기회였다. 코드를 고치는 일보다 메인테이너와 의견을 주고받으며 배운 것이 더 많았고, 오픈소스에서 내가 어떤 마음으로 임해야 하고 어떤 시각으로 코드를 바라봐야 하는지를 처음으로 깨달았다.
+
+내 환경에서 동작한다는 사실만 보고 안심할 수 없었다. 라이브러리가 지원하겠다고 밝힌 모든 버전의 사용자를 떠올리며 직접 실행해 확인하고, 확인한 결과와 내 의견을 근거와 함께 말해야 했다. 상대의 판단을 존중하면서도 모르는 설계는 묻고 배우는 태도 역시 오픈소스에서 함께 일하는 방법이었다.
+
+이번 기여를 계기로 앞으로도 많은 기여를 이어가려 한다. 먼저 React 18에서도 테스트가 실행되도록 테스트 코드를 보완하는 기여에 도전하고, 내가 쓰지 않는 버전의 사용자까지 생각하며 코드를 검토하는 개발자로 성장하고 싶다.
+
+## 참고 자료
+
+- [toss/suspensive PR #1981](https://github.com/toss/suspensive/pull/1981)
+- [react-error-boundary의 withErrorBoundary 구현](https://github.com/bvaughn/react-error-boundary/blob/main/lib/utils/withErrorBoundary.ts)
+- [React 공식 문서의 forwardRef](https://react.dev/reference/react/forwardRef)
+- [React 19의 ref as a prop 안내](https://react.dev/blog/2024/04/25/react-19#ref-as-a-prop)
+6:T50d4,
 > 조영호 저자의 『Object』 1장을 읽고, 책에서 배운 객체지향 개념을 리액트에 맞춰 적용해보며 쓴 글입니다. 객체지향의 시각으로 리액트를 해석한 시도인 만큼, 반박 의견은 언제나 환영합니다!
 
 리액트의 데이터는 부모에서 자식으로, 위에서 아래로만 이동한다. 이로 인해서 데이터가 어디에서 만들어져 어디로 전달되는지 추적하기 쉬워진다는 장점이 있지만 실제로 개발하다 보면 컴포넌트별로 공유가 필요한 데이터가 반드시 생기고 단방향으로만 흐르는 리액트의 특성 때문에 부모-자식 관계가 아닌 컴포넌트끼리는 데이터를 직접 주고받을 수 없다. 리액트 공식 문서는 이런 상태 공유 문제를 [상태 끌어올리기(Lifting State Up)](https://ko.react.dev/learn/sharing-state-between-components)로 해결하라고 안내하는데, 공유가 필요한 상태를 가장 가까운 공통 부모로 올린 다음 부모가 props로 각 자식에게 내려주는 방식이다.
@@ -566,7 +731,7 @@ function OrderPage() {
 상태를 가지고 있어야 하는 책임을 가지는 컴포넌트가 하위 컴포넌트라면, 형제와 상태를 공유해야 한다는 요구 때문에 소유까지 부모에게 넘길 필요는 없다. children을 함수로 받는 FACC를 사용하면 상태를 책임질 컴포넌트가 소유를 그대로 유지한 채 바깥에는 필요한 값만 건네주므로, 책임 할당과 상태 공유라는 두 요구를 함께 만족시키도록 수정할 수 있다.
 
 하지만 모든 경우에 FACC가 상태를 올리지 않고 공유하는 최선의 방법이 되지는 않는다. 트리에서 너무 멀리 떨어진 컴포넌트와 공유해야 하는 상태, 화면 곳곳에서 전역으로 사용되어야 하는 데이터, 원본이 서버에 있는 상태, URL 쿼리와 동기화되어야 하는 데이터와 같은 경우에는 상태의 책임을 하위 컴포넌트 하나로 정하기 어려우므로, 소유를 유지하는 방식이 아닌 각 상황에 맞는 다른 전략이 필요하다.
-6:T6d22,
+7:T6d22,
 # 우아한테크코스 Level 2 1~4주차 회고
 
 ## 방학 동안의 글쓰기
@@ -797,7 +962,7 @@ export default SwitchCase;
 너무 정신없고 할 일 처내기 바쁜 삶을 살아가다 보니, 언젠가는 길을 잃고 방황하며 기대하는 바를 얻지 못한 경우에는 지쳐 열정이 식을 수도 있을 것 같은 두려움도 없지 않아 있기도 하다.
 
 그래도 이 열정 잃지 않고, 남은 Level 2 일정을 잘 마무리하고 엄청나게 성장한 내 모습을 기대하면서 남은 기간도 잘 달려가보려고 한다!
-7:T6265,
+8:T6265,
 # 웹을 앱처럼 만들어 보자! 
 
 > 해당 포스트는 설명을 위하여 다소 생략된 코드가 존재할 수 있습니다.
@@ -1336,7 +1501,7 @@ if (typeof window === "undefined" || isInStackFrame()) return null;
 이번 프로젝트를 하면서 정말 많은 시도를 할 수 있어서 좋은 것 같다. 이번에는 웹뷰에서 웹을 앱과 같은 사용 경험을 주기 위하여 문제 정의를 하고, 직접 개발에 옮기며 결과물을 내기까지 정말로 좋은 경험이었던 것 같다!
 사실 개발한 이후 너무 뿌듯해서 우리 동아리 사람들에게 정말 여기저기 자랑하고 다니기도 했다!
 아직 완벽하지는 않다. iOS에 맞추어서 개발을 했다 보니, 안드로이드에서 뒤로가기를 했을 때에 모션을 넣는 것을 TODO로 가져갈 예정이다. 
-8:T9eea,
+9:T9eea,
 # 배경
 
 나는 현재 안전한 산행을 위한 앱을 개발하고 있다. 이 과정에서 단 한번도 해보지 못했던 앱 개발을 진행해야만 했고, 친숙한 리액트문법을 사용할 수 있는 리액트 네이티브를 선택하게 되었다.
@@ -2334,7 +2499,7 @@ export default function BridgeRequestListener<RequestType, ResponseType>({
 물론 아직도 부족한 점이 많고, 개선할 점이 많은 코드이지만, 기본적인 구조를 완성했다는 점에서 뿌듯하다.
 
 점차 부족한 코드들도 개선해 나가면서, 이 라이브러리를 발전시켜 나가고 싶다.
-기회가 된다면 오픈 소스로 공개하여, 다른 개발자들도 이 라이브러리를 사용할 수 있도록 하고 싶다..!!9:T5e77,
+기회가 된다면 오픈 소스로 공개하여, 다른 개발자들도 이 라이브러리를 사용할 수 있도록 하고 싶다..!!a:T5e77,
 ## csr과 ssr
 
 ### 기술 동향
@@ -2975,7 +3140,7 @@ app.use("/client", express.static("dist/client"));
 
 당근마켓에서는 Vercel과의 강결합을 피하기 위해 Next.js대신 Vite를 사용해서 SSR을 직접구현했다고 한다. 이런 선택지가있다는 것 자체가 흥미로웠다.
 
-참고: [당근마켓의 SSR 구현 사례](https://youtu.be/4UD4EB00AME?si=esxfOc3q_J_oUHdW&t=623)a:T42e9,
+참고: [당근마켓의 SSR 구현 사례](https://youtu.be/4UD4EB00AME?si=esxfOc3q_J_oUHdW&t=623)b:T42e9,
 > ❗️
 >
 > 해당 내용은 개인적으로 공부한 내용을 기록한 글입니다. 정확하지 않는 내용이 있을 수 있으며, 피드백은 언제나 환영입니다!
@@ -3378,7 +3543,7 @@ node ./server/index.js
 이번 포스트에서는 CSR 방식의 React 프로젝트 구성을 해보면서 간단히 React 프로젝트의 동작 방식에 대해 알아보았습니다.
 CSR이 가지는 여러가지 고질적인 문제들이 존재하는데, 이를 개선하기 위해서 SSR(Server Side Rendering)을 적용하기도 합니다.
 
-이후에 React를 사용하여 이러한 SSR을 적용하는 방법에 대하여 글을 작성해보겠습니다!b:T3b28,
+이후에 React를 사용하여 이러한 SSR을 적용하는 방법에 대하여 글을 작성해보겠습니다!c:T3b28,
 # 배너
 
 기존에 기획하였던 홈 화면의 요구사항대로 나의 포트폴리오처럼 나에 대해 관심을 가지는 사람들에게 ‘나 이런사람이다’ 라고 소개할 수 있는 화면을 만들고자 하였다. 
@@ -3811,8 +3976,8 @@ export default function ModalProvider({ children }: ModalProviderProps) {
 
 문제점은 모달의 내용을 어느 컴포넌트에서도 접근이 가능하며, 이를 계속 변경할 때마다 전체 트리의 모든 부분이 재 랜더링이 된다는 것이다. 
 
-확실히 해당 부분에 대해서 문제점이 존재하고, 불필요한 렌더링을 막을 필요가 있다.0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://geongyu09.github.io/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"글 목록\",\"item\":\"https://geongyu09.github.io/posts/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"#react\",\"item\":\"https://geongyu09.github.io/posts/react/\"}]}"}}],["$","$L3",null,{"posts":[{"data":{"title":"[knot] Workers로 CSR의 한계를 넘어보자","date":"2026년 11월 05일","description":"CSR로 동작하는 React 앱에서 Notion 토큰을 브라우저에 노출하지 않고 사용자 피드백을 모으기 위해, 기존 백엔드를 변경하지 않고 Cloudflare Workers로 서버 로직을 추가한 과정과 수집한 피드백을 팀이 판단하기 편하게 정리한 과정을 기록하였습니다.","thumbnail":"/assets/blog/workersUserFeedback/thumbnail.webp","tags":"cloudflare-workers notion react csr 사용자피드백 project","timeStamps":1793836800000},"slug":"workersUserFeedback","content":"$4"},{"data":{"title":"상태 끌어올리기의 역설","date":"2026년 07월 25일","description":"공유가 필요하다는 까닭만으로 상태를 부모로 올렸을 때 생기는 문제를 객체지향 관점으로 확인하고, FACC(Function As Child Component)로 개선해보았습니다.","thumbnail":"/assets/blog/liftingStateUpParadox/thumbnail.webp","tags":"react 객체지향 컴포넌트설계 FACC 상태관리","timeStamps":1784905200000},"slug":"liftingStateUpParadox","content":"$5"},{"data":{"title":"[회고] 우아한테크코스 Level 2 1~4주차 회고","date":"2026년 05월 28일","description":"우아한테크코스 Level 2의 첫 4주를 돌아보며, 방학 동안의 글쓰기부터 송곳 원정대, 미션, 워킹그룹까지의 기록을 남깁니다.","thumbnail":"/assets/blog/wootecoWeek2Review/thumbnail.webp","tags":"회고 우아한테크코스 react 추상화 송곳원정대","timeStamps":1779894000000},"slug":"wootecoLevel2Week1To4Review","content":"$6"},{"data":{"title":"웹을 앱처럼 만들어 보자!","date":"2025년 7월 30일","description":"웹뷰 개발 중 웹에 앱 화면 전환 효과를 주기 위한 시도를 녹여보았습니다!","thumbnail":"/assets/blog/appLikeWeb/webAppComp.gif","tags":"webview animation react next.js library project","timeStamps":1753833600000},"slug":"appLikeWeb","content":"$7"},{"data":{"title":"웹뷰 브리지 라이브러리 개발 기록","thumbnail":"/assets/blog/webviewThreeWayHandshake/thumbnail.webp","description":"웹뷰 브리지 라이브러리 개발 기록입니다. 웹뷰와 네이티브 앱 간의 통신을 위한 라이브러리를 개발하며 겪은 문제와 해결 과정을 공유합니다.","date":"2025년 5월 3일","tags":"react-native webview react project","timeStamps":1746230400000},"slug":"webviewThreeWayHandshake","content":"$8"},{"data":{"title":"React를 사용해 SSR을 구현해보자!","thumbnail":"/assets/blog/reactSsr/SSR결과.gif","description":"React를 사용해 SSR을 구현하는 방법에 대해 정리했습니다. CSR과 SSR의 차이점, React에서의 SSR 구현 방법, 그리고 간단한 카운터 기능을 가진 페이지를 SSR로 구현해보았습니다!","date":"2025년 2월 10일","tags":"react SSR","timeStamps":1739145600000},"slug":"reactSsr","content":"$9"},{"data":{"title":"CRA 없이 React 프로젝트 구성하기: 웹팩과 바벨 설정부터 SSR 준비까지","thumbnail":"/assets/blog/withoutWebpack/cra.png","description":"해당 글은 CRA를 사용하지 않고 CSR 방식의 React 프로젝트를 구성하는 방법을 설명합니다.","date":"2025년 2월 2일","tags":"react webpack babel typescript SSR","timeStamps":1738454400000},"slug":"withoutWebpack","content":"$a"},{"data":{"title":"[블로그] 모달 관리에 관한 고민점들","thumbnail":"/assets/blog/blogModal/image.png","description":"모달 코드와 관련하여 조금 더 좋은 코드를 작성하는 방법에 대한 고민을 담았습니다","date":"2024년 9월 23일","tags":"modal react 개발일지","timeStamps":1726790400000},"slug":"blogModal","content":"$b"}],"totalCount":32,"allTags":["cloudflare-workers","notion","react","csr","사용자피드백","project","yarn-berry","pnp","node.js","commonjs","require","모듈시스템","패키지매니저","npm","node_modules","lockfile","객체지향","컴포넌트설계","FACC","상태관리","회고","우아한테크코스","아키텍처","백엔드","추상화","송곳원정대","functional-programing","프론트엔드","RxJS","자바스크립트","Claude-Code","LLM","에이전트","하네스","기술분석","소프트스킬","AI","jest","esm","babel","transpile","hoisting","mocking","test","node","vm","cjs","jest-runtime","module","test-code","TDD","페어프로그래밍","프롬프팅","webview","디버깅","devtools","CDP","react-native","2025","animation","next.js","library","SSR","webpack","typescript","2024","coding","concept","modal","개발일지","markdown","react-markdown","eeos","컴포넌트테스트","react-query","refactoring","cache"],"activeTag":"react"}]],["$Lc","$Ld"],"$Le"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"qmMOtvc5gZZ_q7W7p5Cuc"}
-c:["$","script","script-0",{"src":"/_next/static/chunks/0th6pf_hj8dk1.js","async":true}]
-d:["$","script","script-1",{"src":"/_next/static/chunks/1erofsd2o29uh.js","async":true}]
-e:["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]
-11:null
+확실히 해당 부분에 대해서 문제점이 존재하고, 불필요한 렌더링을 막을 필요가 있다.0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://geongyu09.github.io/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"글 목록\",\"item\":\"https://geongyu09.github.io/posts/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"#react\",\"item\":\"https://geongyu09.github.io/posts/react/\"}]}"}}],["$","$L3",null,{"posts":[{"data":{"title":"[knot] Workers로 CSR의 한계를 넘어보자","date":"2026년 11월 05일","description":"CSR로 동작하는 React 앱에서 Notion 토큰을 브라우저에 노출하지 않고 사용자 피드백을 모으기 위해, 기존 백엔드를 변경하지 않고 Cloudflare Workers로 서버 로직을 추가한 과정과 수집한 피드백을 팀이 판단하기 편하게 정리한 과정을 기록하였습니다.","thumbnail":"/assets/blog/workersUserFeedback/thumbnail.webp","tags":"cloudflare-workers notion react csr 사용자피드백 project","timeStamps":1793836800000},"slug":"workersUserFeedback","content":"$4"},{"data":{"title":"key 하나로 시작한 첫 오픈소스 기여, suspensive","date":"2026년 09월 08일","description":"suspensive의 Suspense.with()로 감싼 컴포넌트에 key를 넣을 수 없던 타입 버그를 고치며 첫 오픈소스 PR을 올리고, 메인테이너와 Copilot 리뷰를 거쳐 비-JSX 사용 방법과 React 18, 19의 ref 전달 차이까지 검증한 과정을 회고하였습니다.","thumbnail":"/assets/blog/keyOpenSource/thumbnail.webp","tags":"opensource suspensive react typescript 회고","timeStamps":1788825600000},"slug":"keyOpenSource","content":"$5"},{"data":{"title":"상태 끌어올리기의 역설","date":"2026년 07월 25일","description":"공유가 필요하다는 까닭만으로 상태를 부모로 올렸을 때 생기는 문제를 객체지향 관점으로 확인하고, FACC(Function As Child Component)로 개선해보았습니다.","thumbnail":"/assets/blog/liftingStateUpParadox/thumbnail.webp","tags":"react 객체지향 컴포넌트설계 FACC 상태관리","timeStamps":1784905200000},"slug":"liftingStateUpParadox","content":"$6"},{"data":{"title":"[회고] 우아한테크코스 Level 2 1~4주차 회고","date":"2026년 05월 28일","description":"우아한테크코스 Level 2의 첫 4주를 돌아보며, 방학 동안의 글쓰기부터 송곳 원정대, 미션, 워킹그룹까지의 기록을 남깁니다.","thumbnail":"/assets/blog/wootecoWeek2Review/thumbnail.webp","tags":"회고 우아한테크코스 react 추상화 송곳원정대","timeStamps":1779894000000},"slug":"wootecoLevel2Week1To4Review","content":"$7"},{"data":{"title":"웹을 앱처럼 만들어 보자!","date":"2025년 7월 30일","description":"웹뷰 개발 중 웹에 앱 화면 전환 효과를 주기 위한 시도를 녹여보았습니다!","thumbnail":"/assets/blog/appLikeWeb/webAppComp.gif","tags":"webview animation react next.js library project","timeStamps":1753833600000},"slug":"appLikeWeb","content":"$8"},{"data":{"title":"웹뷰 브리지 라이브러리 개발 기록","thumbnail":"/assets/blog/webviewThreeWayHandshake/thumbnail.webp","description":"웹뷰 브리지 라이브러리 개발 기록입니다. 웹뷰와 네이티브 앱 간의 통신을 위한 라이브러리를 개발하며 겪은 문제와 해결 과정을 공유합니다.","date":"2025년 5월 3일","tags":"react-native webview react project","timeStamps":1746230400000},"slug":"webviewThreeWayHandshake","content":"$9"},{"data":{"title":"React를 사용해 SSR을 구현해보자!","thumbnail":"/assets/blog/reactSsr/SSR결과.gif","description":"React를 사용해 SSR을 구현하는 방법에 대해 정리했습니다. CSR과 SSR의 차이점, React에서의 SSR 구현 방법, 그리고 간단한 카운터 기능을 가진 페이지를 SSR로 구현해보았습니다!","date":"2025년 2월 10일","tags":"react SSR","timeStamps":1739145600000},"slug":"reactSsr","content":"$a"},{"data":{"title":"CRA 없이 React 프로젝트 구성하기: 웹팩과 바벨 설정부터 SSR 준비까지","thumbnail":"/assets/blog/withoutWebpack/cra.png","description":"해당 글은 CRA를 사용하지 않고 CSR 방식의 React 프로젝트를 구성하는 방법을 설명합니다.","date":"2025년 2월 2일","tags":"react webpack babel typescript SSR","timeStamps":1738454400000},"slug":"withoutWebpack","content":"$b"},{"data":{"title":"[블로그] 모달 관리에 관한 고민점들","thumbnail":"/assets/blog/blogModal/image.png","description":"모달 코드와 관련하여 조금 더 좋은 코드를 작성하는 방법에 대한 고민을 담았습니다","date":"2024년 9월 23일","tags":"modal react 개발일지","timeStamps":1726790400000},"slug":"blogModal","content":"$c"}],"totalCount":33,"allTags":["cloudflare-workers","notion","react","csr","사용자피드백","project","yarn-berry","pnp","node.js","commonjs","require","모듈시스템","패키지매니저","npm","node_modules","lockfile","opensource","suspensive","typescript","회고","객체지향","컴포넌트설계","FACC","상태관리","우아한테크코스","아키텍처","백엔드","추상화","송곳원정대","functional-programing","프론트엔드","RxJS","자바스크립트","Claude-Code","LLM","에이전트","하네스","기술분석","소프트스킬","AI","jest","esm","babel","transpile","hoisting","mocking","test","node","vm","cjs","jest-runtime","module","test-code","TDD","페어프로그래밍","프롬프팅","webview","디버깅","devtools","CDP","react-native","2025","animation","next.js","library","SSR","webpack","2024","coding","concept","modal","개발일지","markdown","react-markdown","eeos","컴포넌트테스트","react-query","refactoring","cache"],"activeTag":"react"}]],["$Ld","$Le"],"$Lf"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ZOGowXLSuUs-LFfiorYw6"}
+d:["$","script","script-0",{"src":"/_next/static/chunks/0th6pf_hj8dk1.js","async":true}]
+e:["$","script","script-1",{"src":"/_next/static/chunks/1erofsd2o29uh.js","async":true}]
+f:["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]
+12:null

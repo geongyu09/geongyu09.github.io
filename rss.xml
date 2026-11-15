@@ -4,7 +4,7 @@
         <title>건규의 블로그</title>
         <link>https://geongyu09.github.io</link>
         <description>프론트엔드 개발자 박건규가 React, 테스트 코드, 함수형 프로그래밍, 웹뷰를 공부하며 남긴 기록입니다.</description>
-        <lastBuildDate>Thu, 05 Nov 2026 13:59:13 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 15 Nov 2026 05:30:55 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ko</language>
@@ -55,6 +55,19 @@
             <category>node_modules</category>
             <category>lockfile</category>
             <enclosure url="https://geongyu09.github.io/assets/blog/yarnBerryPnpPart1/thumbnail.webp" length="0" type="image/webp"/>
+        </item>
+        <item>
+            <title><![CDATA[key 하나로 시작한 첫 오픈소스 기여, suspensive]]></title>
+            <link>https://geongyu09.github.io/post/keyOpenSource/</link>
+            <guid isPermaLink="false">https://geongyu09.github.io/post/keyOpenSource/</guid>
+            <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[suspensive의 Suspense.with()로 감싼 컴포넌트에 key를 넣을 수 없던 타입 버그를 고치며 첫 오픈소스 PR을 올리고, 메인테이너와 Copilot 리뷰를 거쳐 비-JSX 사용 방법과 React 18, 19의 ref 전달 차이까지 검증한 과정을 회고하였습니다.]]></description>
+            <category>opensource</category>
+            <category>suspensive</category>
+            <category>react</category>
+            <category>typescript</category>
+            <category>회고</category>
+            <enclosure url="https://geongyu09.github.io/assets/blog/keyOpenSource/thumbnail.webp" length="0" type="image/webp"/>
         </item>
         <item>
             <title><![CDATA[상태 끌어올리기의 역설]]></title>
