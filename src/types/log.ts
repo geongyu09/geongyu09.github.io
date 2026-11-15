@@ -205,6 +205,15 @@ export interface ProjectDetailLink {
   label: string;
 }
 
+/** Library · Tool 상세 문단이 속하는 갈래입니다. 상세는 이 순서대로 적습니다. */
+export type ProjectDetailPhase =
+  | '상황'
+  | '문제 정의'
+  | '목표 설정'
+  | '액션'
+  | '결과'
+  | '결론';
+
 /**
  * 모달 오른쪽에 박스 하나로 놓이는 상세 문단입니다. 이미지도 코드도 걸지 않을 문단은 문자열로만 적습니다.
  * 박스를 누르면 href가 있을 때는 그 주소로 이동하고, 없을 때는 모달 안에서 이 문단의 내용으로 바뀝니다.
@@ -219,6 +228,7 @@ export interface ProjectDetailBlock {
   images?: ProjectDetailImage[]; // 뒷받침할 자료가 여러 장이면 image 대신 적고, 모달 왼쪽에서 옆으로 넘겨 봅니다. Library · Tool의 스크롤 보기는 image만 씁니다
   code?: ProjectDetailCode;
   links?: ProjectDetailLink[]; // 그 문단을 읽다가 바로 열어 볼 레포 파일과 문서 주소
+  phase?: ProjectDetailPhase; // Library · Tool 상세에서 이 문단이 속한 갈래. 갈래가 바뀌는 문단 위에 갈래 이름이 제목으로 붙습니다
 }
 
 /** 코드를 미리 색칠해 둔 채로 화면에 넘기는 상세 문단입니다. 색칠은 빌드 때 서버에서 끝냅니다. */

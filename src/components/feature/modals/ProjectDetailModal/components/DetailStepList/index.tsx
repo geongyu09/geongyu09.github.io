@@ -1,6 +1,7 @@
 'use client';
 
 import ScrollFadeIn from '@/components/common/ScrollFadeIn';
+import Eyebrow from '@/components/ds/Eyebrow';
 import { ProjectDetailStep } from '@/types/log';
 import cn from '@/utils/cn';
 import DetailCode from '../DetailCode';
@@ -32,6 +33,9 @@ export default function DetailStepList({
     <ol className="m-0 mt-s-4 flex list-none flex-col p-0 pb-[12vh] lg:pb-[30vh]">
       {details.map((detail, index) => {
         const isActive = index === activeIndex;
+        const startsPhase =
+          detail.phase !== undefined &&
+          detail.phase !== details[index - 1]?.phase;
 
         return (
           <li
@@ -40,6 +44,12 @@ export default function DetailStepList({
             className="flex flex-col justify-center py-s-4 lg:min-h-[38vh] lg:py-s-6"
           >
             <ScrollFadeIn offset="12%" distance={14} duration={500}>
+              {/* 순번과 스크롤 연동이 어긋나지 않도록 갈래 제목은 따로 줄을 만들지 않고 갈래의 첫 문단 안에 답니다. */}
+              {startsPhase && (
+                <Eyebrow className="mb-s-4 text-[13px] text-ink-900">
+                  {detail.phase}
+                </Eyebrow>
+              )}
               <div className="flex items-center gap-s-3" aria-hidden>
                 <span
                   className={cn(

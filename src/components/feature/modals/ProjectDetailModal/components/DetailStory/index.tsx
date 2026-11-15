@@ -95,7 +95,10 @@ export default function DetailStory({
             <ProjectLinkList links={project.links} />
           )}
 
-          <Eyebrow className="mt-s-7 text-[13px] text-ink-900">상세</Eyebrow>
+          {/* 첫 문단에 갈래가 있으면 그 갈래 이름이 제목을 대신합니다. */}
+          {!details[0]?.phase && (
+            <Eyebrow className="mt-s-7 text-[13px] text-ink-900">상세</Eyebrow>
+          )}
           <DetailStepList
             details={details}
             activeIndex={activeIndex}
