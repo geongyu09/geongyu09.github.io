@@ -80,6 +80,10 @@ const EXPERIENCE_DATA: ActivityItem[] = [
             text: 'useSyncExternalStore 전투학습(06-08)에서 "왜 필요한지", "기존 방식으로는 무엇이 문제였는지" 같은 질문 4개를 뽑아 30분 공부한 뒤 화이트보드에 구독과 스냅샷 동작을 그리고 다음 날 수업에서 발표했습니다.',
             href: '/post/wootecoLevel2SecondHalfReview/#usesyncexternalstore-발표',
           },
+          {
+            text: '레벨 3 팀 프로젝트 Knot의 개발 환경을 준비하다가 TypeScript 7이 Yarn Berry의 PnP 환경에서만 모듈을 찾지 못하자 "Yarn Berry는 어떻게 PnP를 구현했을까?"라는 질문을 세우고, 패키지 매니저와 lock 파일의 역할부터 Node.js의 require가 경로를 계산하고 캐시를 확인한 뒤 파일을 읽고 실행하는 과정까지 Node 소스 코드를 따라가며 공부하고 글로 정리했습니다.',
+            href: '/post/yarnBerryPnpPart1/',
+          },
         ],
       },
     ],
@@ -216,6 +220,134 @@ const EXPERIENCE_DATA: ActivityItem[] = [
             paragraphs: [
               '계층을 나누고 응집도를 높이는 일이 왜 중요한지와 인터페이스가 서로 지키기로 한 상호 규약이라는 것을 깨달았습니다.',
               '완벽한 설계는 없고 늘 트레이드오프를 따져야 하기 때문에 지금의 요구사항을 만족하면서 앞으로의 변경도 쉽게 받아들이는 설계를 하려면 분야를 가리지 않고 폭넓게 경험해 봐야 한다고 생각했습니다.',
+            ],
+          },
+        ],
+      },
+      {
+        label: 'Level 3',
+        paragraphs: [
+          '개발보다 기획에 무게를 두는 레벨 방향에 맞춰 매일 가설을 세우고 검증하고 인터뷰하는 사이클을 돌리며, 문제를 정의하고 타깃을 좁혀 프로덕트를 기획하는 역량을 기르려 했습니다.',
+        ],
+        missionLabel: '프로젝트',
+        missions: [
+          {
+            title: 'Knot 프론트엔드 개발',
+            links: [
+              {
+                label: 'webpack 기반 React 프로젝트 환경 설정',
+                href: 'https://github.com/woowacourse-teams/2026-Knot/pull/160',
+              },
+              {
+                label: '개발 환경 AI 코드 리뷰 스크립트',
+                href: 'https://github.com/woowacourse-teams/2026-Knot/pull/233',
+              },
+              {
+                label: 'v0.0.1 첫 릴리즈',
+                href: 'https://github.com/woowacourse-teams/2026-Knot/pull/356',
+              },
+              {
+                label: '배포 링크',
+                href: 'https://knoted.kr/',
+              },
+            ],
+            reviewLabel: '관련 글',
+            reviews: [
+              {
+                label: '[Yarn PnP] 1편. 패키지 매니저와 Yarn Berry',
+                href: '/post/yarnBerryPnpPart1/',
+              },
+            ],
+            paragraphs: [
+              '개발 환경을 준비하며 Yarn Berry의 PnP 방식을 직접 경험해 보려 했지만 TypeScript 7이 PnP 환경에서만 모듈을 찾지 못해 팀은 pnpm으로 바꿨고, 저는 원인을 모른 채 넘어가고 싶지 않아 Yarn Berry가 PnP를 어떻게 구현했는지 따로 공부해 글로 정리했습니다.',
+              '개발에 들어가기 전에 프론트엔드 크루들과 함께 코드 컨벤션과 폴더 구조를 매우 세세하게 정하면서 긍정적인 의미의 논쟁을 많이 했습니다. 머릿속으로만 알던 것을 말로 꺼내 제 주장을 명확하게 전달하는 연습을 했습니다.',
+            ],
+          },
+        ],
+      },
+      {
+        label: 'Level 4',
+        paragraphs: [
+          '웹 성능 최적화와 CSR, SSR, Hybrid Rendering 같은 렌더링 방식, 웹 접근성을 공부하면서 사용자가 실제로 겪는 웹의 품질을 높이는 방법을 익히려 했습니다.',
+          '미션마다 측정 기준을 먼저 정하고 Lighthouse와 Performance 탭, React Profiler, VoiceOver로 확인한 결과를 근거로 개선 여부를 판단하려 했습니다.',
+        ],
+        missions: [
+          {
+            title: '성능 오답노트',
+            links: [
+              {
+                label: '제출 PR',
+                href: 'https://github.com/woowacourse/perf-basecamp/pull/200',
+              },
+              {
+                label: '개선 전 배포 링크',
+                href: 'https://geongyu09.github.io/perf-basecamp/',
+              },
+              {
+                label: '개선 후 배포 링크',
+                href: 'https://d2tn1t8psgiojn.cloudfront.net/',
+              },
+            ],
+            paragraphs: [
+              '개선을 시작하기 전에 Lighthouse는 시크릿 창에서 3번 측정한 중앙값으로, 인터랙션은 CPU 6배 스로틀링에서 같은 시나리오를 3번 녹화한 결과로 판단하기로 측정 절차부터 문서로 정했습니다.',
+              '히어로 이미지를 WebP로, GIF를 MP4로 바꾸고 번들에 minify와 usedExports를 적용해 요청 크기를 줄였으며, 커서 이동과 스크롤, 카드 호버, 패널 전환마다 반복되던 레이아웃 재계산과 페인트를 없앴습니다.',
+              '레이아웃 계산은 사라졌지만 일부 구간에서는 버려지는 프레임이 오히려 늘었고, 개발 빌드에서 한 번씩만 잰 결과로는 개선 전후를 바로 비교할 수 없어서 측정 조건을 맞추지 않은 수치로는 개선 여부를 판단할 수 없다는 것을 배웠습니다.',
+            ],
+          },
+          {
+            title: '렌더링 베이스캠프',
+            links: [
+              {
+                label: '1단계 Next.js로 Hybrid Rendering 구현하기',
+                href: 'https://github.com/woowacourse/rendering-basecamp/pull/123',
+              },
+              {
+                label: '2단계 Node.js로 Classic SSR 구현하기',
+                href: 'https://github.com/woowacourse/rendering-basecamp/pull/164',
+              },
+              {
+                label: '3단계 React + Node.js로 Hybrid Rendering 구현하기',
+                href: 'https://github.com/woowacourse/rendering-basecamp/pull/178',
+              },
+              {
+                label: '비교용 CSR 배포 링크',
+                href: 'https://rendering-basecamp-csr-neon.vercel.app/',
+              },
+              {
+                label: '1단계 배포 링크',
+                href: 'https://rendering-basecamp-nextjs-psi.vercel.app/',
+              },
+              {
+                label: '2단계 배포 링크',
+                href: 'https://geongyu-rendering-basecamp-node-ssr.onrender.com/',
+              },
+              {
+                label: '3단계 배포 링크',
+                href: 'https://geongyu-rendering-basecamp-react-hybrid.onrender.com/',
+              },
+            ],
+            paragraphs: [
+              '1단계에서는 CSR로 동작하던 영화 앱을 Next.js의 getServerSideProps로 다시 구현해 LCP 중앙값이 1.3~1.6초에서 0.7~1.0초로 줄어드는 것을 측정했고, CSR에서도 실패 문구가 먼저 그려질 수 있다는 리뷰를 받은 뒤 FCP를 사용자가 어떤 페이지인지 알아차리는 데 걸리는 시간으로 다시 이해했습니다.',
+              '2단계에서는 React 없이 express와 템플릿 리터럴로 Classic SSR을 구현하면서 HTML에 데이터를 넣는 모든 곳에 escapeHtml을 적용했고, Slow 4G에서 SSR의 FCP가 CSR보다 늦게 나온 원인을 index.css의 @import 체인이 만드는 추가 네트워크 왕복에서 찾았습니다.',
+              '3단계에서는 서버가 URL에 맞는 데이터를 받아 HTML을 렌더링하고 같은 데이터를 window.__INITIAL_DATA__로 넘겨 hydration하도록 구현했으며, 라우팅을 서버와 클라이언트 중 어디에 맡길지 오래 고민하다가 Next.js가 두 방식을 섞어 쓴다는 것을 알고 첫 요청은 서버가 렌더링하고 이후 이동은 클라이언트가 맡도록 만들었습니다.',
+            ],
+          },
+          {
+            title: '컴포넌트 접근성 높이기',
+            links: [
+              {
+                label: '제출 PR',
+                href: 'https://github.com/woowacourse/a11y-airline/pull/186',
+              },
+              {
+                label: '배포 링크',
+                href: 'https://geongyu09.github.io/a11y-airline/',
+              },
+            ],
+            paragraphs: [
+              '"No ARIA is better than Bad ARIA"를 근거로 HTML 기본 기능을 먼저 쓰기로 하고 캐로셀 카드는 div와 onClick 대신 a 태그로, 앱 홍보 팝업은 직접 만든 포커스 트랩 대신 네이티브 dialog의 showModal()로 구현했습니다.',
+              '카드 정보를 읽히게 하려고 숨김 텍스트를 끼우는 방식도 검토했지만 iOS VoiceOver가 블록 요소가 든 링크를 조각내 읽기 때문에 aria-label 하나로 묶는 방식을 골랐고, 손가락으로 카드에 이동하면 aria-label이 적용되지 않는 문제를 직접 확인하면서 같은 마크업도 스크린 리더와 조작 방식에 따라 다르게 읽힌다는 것을 배웠습니다.',
+              '미션에서 익힌 점검 방법을 팀 서비스 Knot의 녹음 문서 읽기 화면에도 적용해 h1 없이 헤딩 단계를 건너뛰는 구조와 모든 화면이 같은 title로 읽히는 문제, 화면 전환을 낭독기가 알리지 않는 문제, 건너뛰기 링크가 없는 문제, 명도 대비가 4.5:1에 못 미치는 글자 9곳을 찾았습니다.',
             ],
           },
         ],
