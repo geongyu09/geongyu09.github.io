@@ -282,20 +282,20 @@ const EXPERIENCE_DATA: ActivityItem[] = [
         label: '프로젝트',
         icon: 'project',
         items: [
-          {
-            title: 'Auth-Econovation',
-            meta: '2026.01 ~ 2026.06',
-            paragraphs: [
-              '동아리 내부 서비스를 개발하면서 동아리원이 SSO로 로그인할 수 있는 서비스를 만들었습니다.',
-              'EEOS 회의에서 로그인 통합이 앱 전환과 함께 상위 과제로 뽑혔는데 웹뷰 앱에서 Slack 로그인 페이지가 막히면서 로그인 통합이 앱 전환의 선행 조건이 되자 SSO를 최우선 과제로 정하고 프로젝트를 시작했습니다.',
-            ],
-            links: [
-              {
-                href: '/log/project/auth-econovation/',
-                label: '프로젝트 상세',
-              },
-            ],
-          },
+          // {
+          //   title: 'Auth-Econovation',
+          //   meta: '2026.03 ~ 2026.06',
+          //   paragraphs: [
+          //     '동아리 내부 서비스를 개발하면서 동아리원이 SSO로 로그인할 수 있는 서비스를 만들었습니다.',
+          //     'EEOS 회의에서 로그인 통합이 앱 전환과 함께 상위 과제로 뽑혔습니다. 웹뷰 앱에서 Slack 로그인 페이지가 막히면서 로그인 통합이 앱 전환의 선행 조건이 되자 SSO를 최우선 과제로 정하고 프로젝트를 시작했습니다.',
+          //   ],
+          //   links: [
+          //     {
+          //       href: '/log/project/auth-econovation/',
+          //       label: '프로젝트 상세',
+          //     },
+          //   ],
+          // },
           {
             title: '산결',
             meta: '2025.04 ~ 현재',
