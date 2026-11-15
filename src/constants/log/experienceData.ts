@@ -6,7 +6,7 @@ const EXPERIENCE_DATA: ActivityItem[] = [
     id: 'woowacourse-8',
     title: '우아한테크코스 8기 수료',
     startDate: '2026-02-24',
-    endDate: '현재',
+    endDate: '2026-12-11',
     org: '우아한형제들',
     role: '프론트엔드 8기',
     roleLabel: '구분',
@@ -298,7 +298,7 @@ const EXPERIENCE_DATA: ActivityItem[] = [
           // },
           {
             title: '산결',
-            meta: '2025.04 ~ 현재',
+            meta: '2025.04 ~ 2026.08',
             paragraphs: [
               '20대 대상 산행 안내 앱을 맡았고 앱 개발 경험이 없어 익숙한 React 문법을 쓰는 React Native를 고른 뒤 사용자 테스트를 빠르게 하려고 화면 대부분을 Next.js 웹뷰로 띄우기로 했습니다.',
             ],
@@ -306,7 +306,7 @@ const EXPERIENCE_DATA: ActivityItem[] = [
           },
           {
             title: 'EEOS',
-            meta: '2024.02 ~ 2026.06',
+            meta: '2024.02 ~ 2026.02',
             paragraphs: [
               'EEOS는 Econovation Event Operation System의 준말로 동아리 안의 행사 등록, 출석, 수요조사를 관리합니다.',
               '동아리 회원이 아닌 사람이 확인할 수 있는 게스트 모드와 슬랙 알림의 release 2.2, 주간발표 집중 개편의 3.0, 마이페이지와 얼리버드의 3.1, 캘린더와 출석 통계의 3.2, 모노레포 전환을 거친 React Native 웹뷰 앱 v4.0과 SSO 연동 v4.0.5까지 개발했습니다.',
