@@ -240,6 +240,7 @@ export interface ProjectItem {
   category: ProjectCategory;
   org: string; // 소속 (동아리, 학교, 회사, 개인 등)
   role: string; // 그 안에서 맡은 역할
+  stack: string[]; // 모달 머리에 늘어놓는 기술 스택. 언어, 프레임워크, 주요 라이브러리, 도구 순으로 적습니다
   description: string; // 목록에 적는 한두 문장 소개
   quote?: string; // 모달 소개 칸 맨 위에 기울여 적는 문제 정의 한 줄
   intro?: string[]; // 모달 소개 칸에 description 대신 한 줄씩 적는 문단. 목록에는 계속 description이 보입니다

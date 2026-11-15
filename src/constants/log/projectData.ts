@@ -10,6 +10,15 @@ const PROJECT_DATA: ProjectItem[] = [
     category: '팀 프로젝트',
     org: '우아한테크코스',
     role: 'FE',
+    stack: [
+      'TypeScript',
+      'React',
+      'TanStack Query',
+      'Zustand',
+      'Web Audio API',
+      'Emotion',
+      'Playwright',
+    ],
     description:
       '팀 프로젝트에서 흩어진 문서를 뒤져 과거 결정을 다시 찾는 비용을 줄여 주는 문서 탐색 서비스입니다.',
     details: [
@@ -138,6 +147,15 @@ const PROJECT_DATA: ProjectItem[] = [
     category: 'npm 패키지',
     org: '개인',
     role: '단독',
+    stack: [
+      'TypeScript',
+      'React',
+      'Next.js',
+      'View Transitions API',
+      'Jest',
+      'tsup',
+      'Yarn Berry',
+    ],
     description:
       'View Transitions 기반 전환 엔진과 뒤로가기 인터랙티브 스크럽 제스처를 제공하는 React 스택 네비게이션 라이브러리입니다.',
     details: [
@@ -495,6 +513,15 @@ const PROJECT_DATA: ProjectItem[] = [
     category: 'npm 패키지',
     org: '개인',
     role: '단독',
+    stack: [
+      'TypeScript',
+      'React',
+      'React Native',
+      'React Native WebView',
+      'postMessage',
+      'tsup',
+      'Yarn Berry',
+    ],
     description:
       '웹뷰와 앱 사이의 메시지가 유실되고 응답을 확인할 수 없던 문제를 풀려고 TCP 3-way handshake로 연결 시점을 맞추고 요청과 응답을 짝지어 주고받게 만든 React Native 웹뷰 브리지입니다.',
     details: [
@@ -896,6 +923,15 @@ const PROJECT_DATA: ProjectItem[] = [
     category: '개발 도구',
     org: '개인',
     role: '단독',
+    stack: [
+      'JavaScript',
+      'Rust',
+      'Tauri',
+      'Node.js',
+      'Express',
+      'WebSocket',
+      'Chrome DevTools Protocol',
+    ],
     description:
       'React Native 앱과 앱 안의 WebView를 한 화면에서 동시에 디버깅하는 Tauri 데스크탑 도구입니다.',
     details: [
@@ -1352,6 +1388,15 @@ const PROJECT_DATA: ProjectItem[] = [
     category: '팀 프로젝트',
     org: '에코노베이션',
     role: '앱 + 웹 FE 전담',
+    stack: [
+      'TypeScript',
+      'React Native',
+      'Expo',
+      'Next.js',
+      'TanStack Query',
+      'Tailwind CSS',
+      'Yarn Berry',
+    ],
     description:
       '등산 코스 검색과 실시간 위치 추적, 긴급 신고를 제공하는 크로스 플랫폼 등산 앱입니다.',
     quote: '“20대에게 산행을 재미있게, 그리고 안전하게 만들어줄 수 없을까?”',
@@ -1512,6 +1557,16 @@ const PROJECT_DATA: ProjectItem[] = [
     category: '팀 프로젝트',
     org: '에코노베이션 Black-company',
     role: 'FE 전담',
+    stack: [
+      'TypeScript',
+      'Next.js',
+      'React Native',
+      'Expo',
+      'TanStack Query',
+      'Jotai',
+      'Tailwind CSS',
+      'Turborepo',
+    ],
     description:
       '동아리 행사의 등록과 출석, 수요조사를 관리하는 서비스로, Next.js 웹과 Expo 앱을 하나의 모노레포에서 함께 운영했습니다.',
     quote: '“동아리 내에서 일어나는 모든 행사를 아카이빙하고 관리하자!”',
@@ -1564,6 +1619,15 @@ const PROJECT_DATA: ProjectItem[] = [
     category: '팀 프로젝트',
     org: '에코노베이션',
     role: 'FE',
+    stack: [
+      'TypeScript',
+      'Next.js',
+      'TanStack Query',
+      'Jotai',
+      'Tailwind CSS',
+      'Cypress',
+      'pnpm',
+    ],
     description:
       '동아리 신입모집 플랫폼으로 지원서 작성과 제출, 면접관용 칸반보드, 관리자용 TF 선정과 합불 상태 관리를 제공합니다.',
     details: [
@@ -1590,6 +1654,15 @@ const PROJECT_DATA: ProjectItem[] = [
     category: '팀 프로젝트',
     org: '에코노베이션 *23#',
     role: 'FE 단독',
+    stack: [
+      'TypeScript',
+      'Next.js',
+      'TanStack Query',
+      'Recoil',
+      'Axios',
+      'Tailwind CSS',
+      'AWS S3',
+    ],
     description:
       '학생 같은 비전문인도 펀딩을 열고 후원받을 수 있는 대학생 펀딩 중계 서비스입니다.',
     details: [
@@ -1612,6 +1685,14 @@ const PROJECT_DATA: ProjectItem[] = [
     category: '개인 프로젝트',
     org: '개인',
     role: '단독',
+    stack: [
+      'TypeScript',
+      'Next.js',
+      'NextAuth.js',
+      'SWR',
+      'Sanity',
+      'Tailwind CSS',
+    ],
     description: '암기 과목 공부를 돕는 커뮤니티형 학습 플랫폼입니다.',
     details: [
       'DB 대신 Headless CMS(Sanity)를 쓰고 프론트엔드와 서버를 Next.js 하나로 통합했으며 인증에는 NextAuth를, 데이터 페칭에는 SWR 컨텍스트를 붙였습니다.',

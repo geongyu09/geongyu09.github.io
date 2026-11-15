@@ -10,6 +10,7 @@ import { useRef } from 'react';
 import DetailStage from '../DetailStage';
 import DetailStepList from '../DetailStepList';
 import ProjectLinkList from '../ProjectLinkList';
+import ProjectStackList from '../ProjectStackList';
 import useDetailStory from '../../hooks/useDetailStory';
 
 interface Props {
@@ -62,6 +63,7 @@ export default function DetailStory({
           <p className="m-0 mt-s-3 font-mono text-[13px] leading-[1.6] text-ink-500">
             {period} · {project.org} · {project.role}
           </p>
+          <ProjectStackList stack={project.stack} />
         </div>
 
         <DetailStage

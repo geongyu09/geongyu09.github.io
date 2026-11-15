@@ -18,6 +18,7 @@ import DetailGallery from './components/DetailGallery';
 import DetailStory from './components/DetailStory';
 import DetailView from './components/DetailView';
 import ProjectLinkList from './components/ProjectLinkList';
+import ProjectStackList from './components/ProjectStackList';
 
 interface ProjectDetailModalProps {
   project: ProjectItem;
@@ -144,6 +145,7 @@ export default function ProjectDetailModal({
                   <p className="m-0 mt-s-3 font-mono text-[13px] leading-[1.6] text-ink-500">
                     {period} · {project.org} · {project.role}
                   </p>
+                  <ProjectStackList stack={project.stack} />
                 </div>
 
                 <div className="mt-s-7">
