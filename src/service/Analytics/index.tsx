@@ -1,4 +1,5 @@
 import Script from 'next/script';
+import PostHog from './components/PostHog';
 
 const GA_MEASUREMENT_ID = 'G-QL9PGT4MZ5';
 
@@ -25,6 +26,7 @@ export default function Analytics() {
           `,
         }}
       />
+      <PostHog />
     </>
   );
 }
