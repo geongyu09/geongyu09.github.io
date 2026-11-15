@@ -26,8 +26,6 @@ export default function ProjectSection({
 }: Props) {
   /** Contribution은 기간과 설명을 적지 않습니다. */
   const isTitleOnly = sectionKey === 'contribution';
-  /** Contribution은 상세 모달을 열지 않고 목록에서 끝납니다. */
-  const hasDetail = !isTitleOnly;
 
   return (
     <div>
@@ -42,12 +40,10 @@ export default function ProjectSection({
               <div className="flex flex-col gap-s-2 sm:flex-row sm:justify-between sm:items-baseline sm:gap-s-4">
                 <p className="m-0 text-[18px] text-ink-950 font-medium">
                   {project.title}
-                  {hasDetail && (
-                    <FiPlus
-                      className="inline-block ml-[3px] align-[-1px] text-ink-400 transition-transform group-hover:rotate-90"
-                      size={14}
-                    />
-                  )}
+                  <FiPlus
+                    className="inline-block ml-[3px] align-[-1px] text-ink-400 transition-transform group-hover:rotate-90"
+                    size={14}
+                  />
                 </p>
                 {!isTitleOnly && (
                   <span className="font-mono text-[14px] text-ink-500 shrink-0">
@@ -75,18 +71,14 @@ export default function ProjectSection({
               key={`${project.title}-${project.startDate}`}
               className={cn(i > 0 && 'border-t border-ink-200')}
             >
-              {hasDetail ? (
-                <Link
-                  href={ROUTE_PATH.LOG_PROJECT({ id: project.id })}
-                  scroll={false}
-                  aria-label={`${project.title} 상세 보기`}
-                  className="group block w-full py-s-3 text-left transition-opacity hover:opacity-70"
-                >
-                  {body}
-                </Link>
-              ) : (
-                <div className="block w-full py-s-3 text-left">{body}</div>
-              )}
+              <Link
+                href={ROUTE_PATH.LOG_PROJECT({ id: project.id })}
+                scroll={false}
+                aria-label={`${project.title} 상세 보기`}
+                className="group block w-full py-s-3 text-left transition-opacity hover:opacity-70"
+              >
+                {body}
+              </Link>
             </li>
           );
         })}

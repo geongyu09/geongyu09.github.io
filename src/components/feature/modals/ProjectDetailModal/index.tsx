@@ -143,7 +143,10 @@ export default function ProjectDetailModal({
                     {project.title}
                   </h2>
                   <p className="m-0 mt-s-3 font-mono text-[13px] leading-[1.6] text-ink-500">
-                    {period} · {project.org} · {project.role}
+                    {/* 오픈소스 기여는 기간을 적지 않습니다. */}
+                    {getProjectSectionKey(project) !== 'contribution' &&
+                      `${period} · `}
+                    {project.org} · {project.role}
                   </p>
                   <ProjectStackList stack={project.stack} />
                 </div>

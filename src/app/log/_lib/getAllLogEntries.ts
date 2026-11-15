@@ -6,6 +6,7 @@ import {
   formatPresentationDate,
   formatYearMonth,
 } from '@/lib/log/formatLogDate';
+import { getProjectSectionKey } from '@/lib/log/projectSection';
 import { LogEntry } from '@/types/log';
 
 const formatDay = (date: string) => date.replace(/-/g, '.');
@@ -33,7 +34,11 @@ const getAllLogEntries = (): LogEntry[] => {
     type: 'project',
     title: project.title,
     date: project.startDate,
-    displayDate: formatSpan(project.startDate, project.endDate),
+    // 오픈소스 기여는 기간을 적지 않습니다.
+    displayDate:
+      getProjectSectionKey(project) === 'contribution'
+        ? ''
+        : formatSpan(project.startDate, project.endDate),
     meta: project.category,
     project,
   }));

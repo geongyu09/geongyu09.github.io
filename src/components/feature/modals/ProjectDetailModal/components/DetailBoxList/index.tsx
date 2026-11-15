@@ -1,5 +1,6 @@
 'use client';
 
+import OpenPrBadge from '@/components/feature/Log/OpenPrBadge';
 import { ProjectDetailStep } from '@/types/log';
 import cn from '@/utils/cn';
 import Link from 'next/link';
@@ -34,6 +35,7 @@ function BoxFace({
         <span className="font-mono text-[12px] tracking-[0.06em] text-ink-500">
           {detail.tag ?? padOrder(order)}
         </span>
+        {detail.openPr && <OpenPrBadge className="mr-auto" />}
         <span className="shrink-0 text-ink-400">{icon}</span>
       </div>
       {detail.title && (

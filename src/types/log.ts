@@ -229,6 +229,7 @@ export interface ProjectDetailBlock {
   code?: ProjectDetailCode;
   links?: ProjectDetailLink[]; // 그 문단을 읽다가 바로 열어 볼 레포 파일과 문서 주소
   phase?: ProjectDetailPhase; // Library · Tool 상세에서 이 문단이 속한 갈래. 갈래가 바뀌는 문단 위에 갈래 이름이 제목으로 붙습니다
+  openPr?: string; // 이 박스가 가리키는 기여의 PR이 아직 머지되지 않았을 때 적는 PR 주소. 적으면 박스 안에 Open 표시가 붙고, 머지되면 지웁니다
 }
 
 /** 코드를 미리 색칠해 둔 채로 화면에 넘기는 상세 문단입니다. 색칠은 빌드 때 서버에서 끝냅니다. */
