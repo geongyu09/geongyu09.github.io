@@ -1,0 +1,20 @@
+{
+  "worktree": {
+    "setup": "bun install"
+  },
+  "scripts": {
+    "dev": {
+      "type": "service",
+      "command": "bun run dev -p $PASEO_PORT"
+    },
+    "lint": {
+      "command": "bun run lint"
+    },
+    "build": {
+      "command": "bun run build"
+    },
+    "deploy": {
+      "command": "bun run deploy"
+    }
+  }
+}
