@@ -3,6 +3,205 @@ import { ProjectItem } from '@/types/log';
 /** 시작일 내림차순으로 둡니다. 종료일이 '현재'인 항목은 진행 중인 프로젝트입니다. */
 const PROJECT_DATA: ProjectItem[] = [
   {
+    id: 'paseo-agent-dashboard',
+    title: 'paseo-agent-dashboard',
+    startDate: '2026-11-10',
+    endDate: '2026-11-14',
+    category: 'npm 패키지',
+    org: '개인',
+    role: '단독',
+    stack: [
+      'TypeScript',
+      'React Native',
+      'Node.js',
+      'Paseo Plugin API',
+      'TanStack Query',
+      'Zod',
+      'Claude Code CLI',
+    ],
+    description:
+      'Agent board라는 이름으로 Paseo 에이전트를 상태, 모델, 컨텍스트 사용량과 함께 라이브 트리 카드로 보여 주고 부모 에이전트가 보낸 지시를 화살표에서 펼쳐 보게 만든 Paseo 플러그인입니다.',
+    details: [
+      {
+        phase: '상황',
+        text: 'Paseo에서는 한 프로젝트의 에이전트가 여러 워크스페이스에서 실행되며, 에이전트가 다른 Paseo 에이전트를 띄울 때는 첫 지시로 일을 맡기고 자기 세션 안에서는 Claude의 Agent 도구 같은 서브 에이전트를 띄우기도 합니다.',
+      },
+      {
+        phase: '문제 정의',
+        text: 'Paseo가 저장한 에이전트 제목은 첫 프롬프트 앞부분을 잘라 둔 값이라 현재 작업을 알려 주지 못했고, 에이전트 정보에는 부모 필드가 없었습니다. 부모가 보낸 지시는 agent_message라는 이름의 tool_call로 자식 에이전트의 타임라인에 섞여 기록됐습니다. Paseo 에이전트가 자기 세션 안에서 띄운 서브 에이전트는 Paseo 에이전트에 포함되지 않고 부모 타임라인에 tool_call로 기록됐습니다. 서브 에이전트를 백그라운드로 실행하면 시작하자마자 completed로 표시되고 끝나도 기록이 추가되지 않아 실제 상태를 알 수 없었습니다. Paseo 플러그인 API도 서브 에이전트 목록을 제공하지 않았습니다.',
+      },
+      {
+        phase: '목표 설정',
+        text: '여러 워크스페이스에서 실행되는 Paseo 에이전트의 현재 작업과 부모 관계를 살펴볼 수 있도록, 에이전트마다 상태와 모델, 컨텍스트 사용량을 표시한 카드를 트리로 배치하고 부모가 보낸 지시를 화살표에서 펼쳐 보는 플러그인을 만들기로 했습니다. Paseo 0.15.3 이상에서 플러그인 전용 계정이나 별도 설정 없이 쓸 수 있게 하면서, 카드 제목과 현재 작업을 정리하는 Claude Haiku 요약은 끌 수 있는 선택 기능으로 두기로 했습니다.',
+      },
+      {
+        phase: '액션',
+        text: 'Agent board를 워크스페이스 패널로 만들어 카드마다 상태와 모델, 권한 모드 태그와 컨텍스트 사용량 막대를 붙였습니다. 다른 에이전트가 띄운 에이전트는 paseo.parent-agent-id 라벨로 부모를 찾아 화살표로 이었으며, 화살표를 누르면 부모의 지시가 펼쳐집니다. 카드 제목과 현재 작업은 Claude Code CLI로 Haiku를 불러 요약합니다. 임시 폴더에서 도구와 설정, MCP 서버를 끈 채로 CLI를 실행해 프로젝트의 CLAUDE.md가 요약에 섞이지 않게 했고, 헤더의 스위치로 요약을 끌 수도 있게 했습니다. 1.1.0에서는 서브 에이전트의 실제 상태 표시를 목표로 더해, 플러그인 서버가 같은 기기의 데몬에 직접 연결해 읽은 상태를 부모 카드 아래 작은 카드로 보여 주게 했습니다.',
+        image: {
+          src: '/assets/log/project/paseo-agent-dashboard/instructions.webp',
+          alt: '화살표를 눌러 부모 에이전트가 보낸 지시 목록을 펼친 화면',
+          caption: '화살표에서 펼친 지시 목록',
+        },
+        links: [
+          {
+            href: 'https://github.com/geongyu09/paseo-agent-dashboard/blob/main/server/summary.ts',
+            label: '요약을 부르는 코드',
+          },
+          {
+            href: 'https://github.com/geongyu09/paseo-agent-dashboard/blob/main/server/subagents.ts',
+            label: '서브 에이전트를 읽는 코드',
+          },
+          {
+            href: 'https://github.com/geongyu09/paseo-agent-dashboard/blob/main/OVERVIEW.md',
+            label: '기능과 데이터 흐름 문서',
+          },
+        ],
+        code: {
+          lang: 'ts',
+          caption: 'Haiku를 부르는 Claude Code 실행 옵션',
+          code: `
+            const child = spawn("claude", [
+              "-p", "--model", "haiku",
+              "--tools", "",
+              "--no-session-persistence",
+              "--strict-mcp-config",
+              "--disable-slash-commands",
+              "--setting-sources", "",
+              "--output-format", "json",
+              "--json-schema", schema,
+            ], {
+              // 프로젝트의 CLAUDE.md를 읽지 않게 합니다.
+              cwd: tmpdir(),
+              timeout: 60_000,
+            });
+          `,
+        },
+      },
+      {
+        phase: '결과',
+        text: '제 기기의 데몬에는 레포 폴더 경로로 설치해 사용하고 있으며, npm에는 2026년 11월 10일에 1.0.0을, 11월 14일에 1.1.2를 배포해 npm 패키지 이름을 붙인 paseo plugin add 명령으로 설치할 수 있게 했습니다. 새 버전을 npm에 올리면 Paseo 플러그인 레지스트리에 해당 버전을 반영하는 PR이 자동으로 만들어지도록 했습니다. 보드는 앱 언어가 영어와 한국어, 중국어 간체일 때 해당 언어로 표시되며 나머지 언어에서는 영어로 보이지만, Haiku 요약은 보드가 지원하지 않는 언어에서도 앱 언어로 작성됩니다.',
+        image: {
+          src: '/assets/log/project/paseo-agent-dashboard/board-dark.webp',
+          alt: '워크스페이스별로 묶인 에이전트 카드가 화살표로 이어진 Agent board 화면',
+          caption: '완성한 Agent board 화면',
+        },
+      },
+      {
+        phase: '결론',
+        text: 'Paseo가 에이전트를 띄운 프로필을 기록하지 않아 카드에는 프로바이더와 모델, 권한, effort가 현재 설정과 모두 일치하는 프로필을 추정해 표시하고 있으며, 비밀번호가 필요하거나 소켓으로 요청을 받는 데몬에서는 서브 에이전트 카드를 표시하지 못합니다. macOS 외의 운영체제에서는 테스트하지 않았지만, Claude Code 호출이 실패하면 카드에 요약 대신 Paseo 제목과 마지막 활동을 표시하도록 했습니다.',
+      },
+    ],
+    links: [
+      {
+        type: 'repo',
+        href: 'https://github.com/geongyu09/paseo-agent-dashboard',
+      },
+      {
+        type: 'npm',
+        href: 'https://www.npmjs.com/package/@geongyu09/paseo-agent-dashboard',
+      },
+    ],
+  },
+  {
+    id: 'prplay',
+    title: 'prplay',
+    startDate: '2026-09-27',
+    endDate: '2026-10-10',
+    category: '개발 도구',
+    org: '개인',
+    role: '단독',
+    stack: [
+      'TypeScript',
+      'React',
+      '@mswjs/interceptors',
+      'CodeMirror',
+      'Vite',
+      'vite-plugin-singlefile',
+      'Claude Code Plugin',
+    ],
+    description:
+      'PR 설명과 바뀐 컴포넌트, 페이지의 플레이그라운드를 HTML 한 장으로 만들어 Claude 아티팩트로 공유하는 리뷰 페이지 스킬입니다.',
+    details: [
+      {
+        phase: '상황',
+        text: 'Knot 프런트엔드는 요청을 axios로 보내되 SSE에는 fetch를 쓰고 있었습니다. 처음 리뷰 페이지를 만들어 볼 대상으로는 문서 화면 상단에 경로를 표시하는 Breadcrumb과 문서를 넘기는 Stepper를 공용 컴포넌트로 추가한 PR #366을 골랐습니다.',
+      },
+      {
+        phase: '문제 정의',
+        text: 'HTML 파일은 GitHub PR에 첨부해도 렌더링되지 않아 리뷰 페이지를 Claude 아티팩트로 공유하려 했습니다. 하지만 아티팩트에는 16MB 이하의 HTML 파일 하나만 올릴 수 있었고 Service Worker 등록과 외부 URL의 fetch 요청도 막혀 있었습니다. Storybook은 빌드 결과가 여러 파일이라 올릴 수 없었으며, React Cosmos와 Ladle은 파일 하나로 합칠 수는 있었지만 둘 다 쿼리 문자열과 History API로 스토리를 골랐습니다. 그래서 저는 두 도구가 단일 HTML 제약에 맞지 않는 데다 아티팩트가 쿼리를 넘기지 않아 특정 스토리로 바로 접근하는 링크도 쓸 수 없다고 판단했습니다.',
+        links: [
+          {
+            href: 'https://github.com/geongyu09/prplay/blob/main/plan.md',
+            label: '설계와 결정 근거 문서',
+          },
+        ],
+      },
+      {
+        phase: '목표 설정',
+        text: '기존 도구에 단일 파일 빌드를 붙이는 대신 fixture 형식과 Controls, actions를 참고해 PR 하나를 HTML 파일 하나로 만드는 방식을 직접 구현하기로 했으며, PR을 처음 보는 리뷰어도 개요 탭만 읽으면 변경 내용과 이유, 검토할 순서와 위험을 알 수 있게 하려 했습니다. 화면에는 AI가 PR 설명을 일곱 항목으로 정리한 개요 탭을 맨 위에 두는 한편, 리뷰 대상별 탭에 실제 컴포넌트를 렌더링한 미리보기와 타입에서 만든 props 컨트롤, 엣지 케이스 프리셋, 소스와 PR diff를 보여 주는 코드 패널을 함께 표시하도록 설계했습니다.',
+        links: [
+          {
+            href: 'https://github.com/geongyu09/prplay/blob/main/README.md',
+            label: 'README',
+          },
+        ],
+      },
+      {
+        phase: '액션',
+        text: '스킬이 PR 본문과 커밋, diff를 읽어 개요를 담은 pr.ts와 바뀐 컴포넌트나 페이지마다 하나씩 두는 케이스 파일을 쓴 뒤, 검사를 통과할 때까지 PR 폴더 안의 파일만 고치도록 했습니다. 아티팩트에서는 Service Worker를 쓸 수 없어 @mswjs/interceptors로 fetch와 함께 axios가 브라우저에서 쓰는 XHR까지 가로챘고, 쿼리와 hash 값도 넘어오지 않아 리뷰어가 편집한 props와 네트워크 목 시나리오는 localStorage에 저장했습니다. 처음에는 폰트도 파일 안에 넣었습니다. 10월 4일 폰트 때문에 공개 공유가 막히는 것을 보고 빌드에서 제외했습니다. 마지막에는 스킬을 Claude Code 플러그인 prplay로 묶어 마켓플레이스로 설치하게 했습니다.',
+        links: [
+          {
+            href: 'https://github.com/geongyu09/prplay/blob/main/plugins/prplay/skills/review-page/SKILL.md',
+            label: '스킬 문서',
+          },
+          {
+            href: 'https://github.com/geongyu09/prplay/blob/main/plugins/prplay/skills/review-page/src/runtime/mock/startMocking.ts',
+            label: '요청을 가로채는 코드',
+          },
+        ],
+        code: {
+          lang: 'ts',
+          caption: 'fetch와 XHR을 함께 가로채는 부분',
+          code: `
+            const interceptor = new BatchInterceptor({
+              name: "review-kit",
+              interceptors: [
+                new FetchInterceptor(),
+                new XMLHttpRequestInterceptor(),
+              ],
+            });
+
+            interceptor.on(
+              "request",
+              async ({ request, controller }) => {
+                let response = await getResponse(
+                  toHandlers(getRoutes()),
+                  request,
+                );
+                if (!response) {
+                  response = HttpResponse.json(
+                    { message: \`목 없음: \${request.url}\` },
+                    { status: 501 },
+                  );
+                }
+                controller.respondWith(response);
+              },
+            );
+          `,
+        },
+      },
+      {
+        phase: '결과',
+        text: '아티팩트에서 Stepper의 이전/다음 버튼과 Breadcrumb이 콘솔 오류 없이 동작했고, Knot 워크스페이스 홈 페이지에서는 네트워크 목을 묶은 정상, 빈 상태, 로딩, 500 에러 시나리오를 전환할 때마다 화면이 바뀌었습니다. 처음 보는 Knot PR 세 개에서 에이전트가 SKILL.md만 읽고 스킬을 실행했을 때도 세 PR 모두 첫 시도에 tsc와 빌드와 스모크 테스트를 통과했으며, 프로젝트의 src는 바뀌지 않았습니다.',
+      },
+      {
+        phase: '결론',
+        text: '2026년 10월 5일 기준으로 스킬이 생성한 케이스를 사람이 검토해 규칙에 반영하는 작업은 마치지 못했으며, 로그아웃 상태에서 공개 링크로 리뷰 페이지에 접속할 수 있는지도 아직 확인해야 했습니다. Anthropic 디렉터리에도 플러그인을 제출하지 않았습니다. 제출 요구 사항과 심사 기간은 제출 직전에 확인하기로 했습니다.',
+      },
+    ],
+    links: [{ type: 'repo', href: 'https://github.com/geongyu09/prplay' }],
+  },
+  {
     id: 'knot',
     title: 'Knot',
     startDate: '2026-08-01',
