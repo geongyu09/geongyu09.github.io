@@ -3,6 +3,18 @@ import { ActivityItem } from '@/types/log';
 /** 시작일 내림차순으로 둡니다. 종료일이 '현재'인 항목은 아직 이어 가는 활동입니다. */
 const EXPERIENCE_DATA: ActivityItem[] = [
   {
+    id: 'toss-platform-intern',
+    title: '토스 Platform Engineer 인턴',
+    startDate: '2027-01-04',
+    endDate: '현재', // 2027-02-26에 끝나면 날짜로 바꿉니다
+    org: '토스 (비바리퍼블리카)',
+    role: '코어 프론트엔드 플랫폼팀 · Platform Engineer 인턴',
+    description:
+      '토스 코어의 프론트엔드 플랫폼팀에서 Platform Engineer 인턴으로 일하면서 프론트엔드 개발자들이 함께 쓰는 라이브러리를 만들고 있습니다.',
+    thumbnail: '/assets/log/experience/toss-platform-intern.webp',
+    thumbnailAlt: '토스 로고',
+  },
+  {
     id: 'woowacourse-8',
     title: '우아한테크코스 8기 수료',
     startDate: '2026-02-24',
