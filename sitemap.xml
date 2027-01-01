@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url>
 <loc>https://geongyu09.github.io/</loc>
-<lastmod>2026-12-18T00:00:00.000Z</lastmod>
+<lastmod>2026-11-05T00:00:00.000Z</lastmod>
 <changefreq>weekly</changefreq>
 <priority>1</priority>
 </url>
 <url>
 <loc>https://geongyu09.github.io/posts/</loc>
-<lastmod>2026-12-18T00:00:00.000Z</lastmod>
+<lastmod>2026-11-05T00:00:00.000Z</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.7</priority>
 </url>
@@ -16,15 +16,6 @@
 <loc>https://geongyu09.github.io/log/</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
-</url>
-<url>
-<loc>https://geongyu09.github.io/post/remind2026/</loc>
-<image:image>
-<image:loc>https://geongyu09.github.io/assets/blog/remind2026/thumbnail.webp</image:loc>
-</image:image>
-<lastmod>2026-12-18T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
 </url>
 <url>
 <loc>https://geongyu09.github.io/post/workersUserFeedback/</loc>
@@ -83,7 +74,7 @@
 <url>
 <loc>https://geongyu09.github.io/post/wootecoLevel2Week1To4Review/</loc>
 <image:image>
-<image:loc>https://geongyu09.github.io/assets/blog/wootecoWeek2Review/thumbnail.webp</image:loc>
+<image:loc>https://geongyu09.github.io/assets/blog/wootecoLevel2Week1To4Review/thumbnail.webp</image:loc>
 </image:image>
 <lastmod>2026-05-27T15:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
@@ -324,12 +315,6 @@
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://geongyu09.github.io/posts/%ED%9A%8C%EA%B3%A0/</loc>
-<lastmod>2026-12-18T00:00:00.000Z</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.5</priority>
-</url>
-<url>
 <loc>https://geongyu09.github.io/posts/react/</loc>
 <lastmod>2026-11-05T00:00:00.000Z</lastmod>
 <changefreq>weekly</changefreq>
@@ -367,6 +352,12 @@
 </url>
 <url>
 <loc>https://geongyu09.github.io/posts/typescript/</loc>
+<lastmod>2026-09-08T00:00:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://geongyu09.github.io/posts/%ED%9A%8C%EA%B3%A0/</loc>
 <lastmod>2026-09-08T00:00:00.000Z</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.5</priority>
