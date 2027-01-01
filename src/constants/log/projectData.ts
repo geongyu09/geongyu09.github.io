@@ -489,7 +489,7 @@ const PROJECT_DATA: ProjectItem[] = [
   },
   {
     id: 'geongyu-bridge',
-    title: '@geongyu/react-native-bridge',
+    title: 'react-native-bridge',
     startDate: '2026-02-01',
     endDate: '현재',
     category: 'npm 패키지',
