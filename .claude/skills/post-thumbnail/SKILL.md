@@ -1,6 +1,6 @@
 ---
 name: post-thumbnail
-description: '블로그 글의 썸네일 이미지를 생성합니다. 글의 프론트매터(title, tags, date)를 읽어 기존 썸네일들과 통일된 스타일의 SVG를 디자인하고, Chrome headless로 PNG 변환 후 cwebp로 webp 변환하여 `public/assets/blog/[글 제목]/thumbnail.webp`로 저장한 뒤 프론트매터의 thumbnail 필드를 갱신합니다. "썸네일 만들어줘", "이 글 썸네일 생성해줘" 등의 요청 시 이 스킬을 사용하세요.'
+description: '제목, 태그, 날짜를 글자로 적는 글자형 썸네일을 생성합니다. 블로그 글 썸네일의 기본 스킬은 post-image(손그림 일러스트)이므로, 사용자가 "글자형 썸네일", "텍스트 썸네일", "예전 스타일 썸네일"처럼 글자로 된 썸네일을 명시한 경우에만 사용하세요. 글의 프론트매터(title, tags, date)를 읽어 기존 썸네일들과 통일된 스타일의 SVG를 디자인하고, Chrome headless로 PNG 변환 후 cwebp로 webp 변환하여 `public/assets/blog/[글 제목]/thumbnail.webp`로 저장한 뒤 프론트매터의 thumbnail 필드를 갱신합니다.'
 disable-model-invocation: false
 user-invocable: true
 ---
