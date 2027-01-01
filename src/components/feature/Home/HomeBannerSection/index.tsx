@@ -1,30 +1,19 @@
 import Eyebrow from '@/components/ds/Eyebrow';
 import ROUTE_PATH from '@/constants/path/routePath';
-import {
-  getAllPosts,
-  getLatestPost,
-  getPostsCountByYear,
-  getStartYear,
-  getTopTags,
-} from '@/lib/post/post';
+import { getLatestPost } from '@/lib/post/post';
 import { getRecencyLabel } from '@/utils/getRecencyLabel';
+import Image from 'next/image';
 import Link from 'next/link';
-
-const pad2 = (n: number) => n.toString().padStart(2, '0');
 
 export default function HomeBannerSection() {
   const latest = getLatestPost();
-  const totalCount = getAllPosts().length;
-  const currentYear = new Date().getFullYear();
-  const thisYearCount = getPostsCountByYear(currentYear);
-  const topics = getTopTags(3);
-  const startYear = getStartYear();
+  const postHref = ROUTE_PATH.POST_DETAIL({ slug: latest.slug });
   const recencyLabel = getRecencyLabel(latest.data.timeStamps);
 
   return (
     <section className="border-b border-ink-200">
       <div className="max-w-container mx-auto px-s-5 lg:px-s-7 pt-s-7 pb-s-7 md:pt-s-9 md:pb-s-8">
-        <div className="grid gap-s-7 md:gap-s-8 md:grid-cols-[1.4fr_1fr] items-start">
+        <div className="grid gap-s-7 md:gap-s-8 md:grid-cols-[1.7fr_1fr] items-start">
           {/* LEFT — Now writing */}
           <div>
             <div className="flex items-center gap-s-2 mb-s-5">
@@ -38,7 +27,7 @@ export default function HomeBannerSection() {
               </span>
             </div>
 
-            <h1 className="text-[32px] md:text-[40px] leading-[1.2] tracking-[-0.02em] font-medium m-0 max-w-[560px]">
+            <h1 className="text-[32px] md:text-[40px] leading-[1.2] tracking-[-0.02em] font-medium m-0 max-w-[600px]">
               <span className="text-ink-500">{recencyLabel},</span>
               <br />
               {latest.data.title}
@@ -46,30 +35,28 @@ export default function HomeBannerSection() {
             </h1>
 
             <Link
-              href={ROUTE_PATH.POST_DETAIL({ slug: latest.slug })}
+              href={postHref}
               className="inline-flex items-center gap-s-2 mt-s-5 text-[13px] text-blue-600 border-b border-blue-600 pb-[2px]"
             >
               계속 읽기 <span aria-hidden>→</span>
             </Link>
           </div>
 
-          {/* RIGHT — The Index */}
-          <aside className="pt-s-5 border-t border-ink-900">
-            <Eyebrow className="mb-s-4 text-ink-900">The Index</Eyebrow>
-            <dl className="m-0 grid grid-cols-[1fr_auto] gap-y-s-2 text-[13px]">
-              <dt className="text-ink-500">전체 글</dt>
-              <dd className="m-0 font-mono">{pad2(totalCount)}</dd>
-
-              <dt className="text-ink-500">이번 해 발행</dt>
-              <dd className="m-0 font-mono">{pad2(thisYearCount)}</dd>
-
-              <dt className="text-ink-500">주제</dt>
-              <dd className="m-0 font-mono">{topics.join(' · ')}</dd>
-
-              <dt className="text-ink-500">시작</dt>
-              <dd className="m-0 font-mono">{startYear}</dd>
-            </dl>
-          </aside>
+          {/* RIGHT — 최신 글 썸네일 */}
+          <Link href={postHref} className="block">
+            {/* 썸네일마다 비율(2:1, 16:9)이 달라 자르지 않고 원본 비율대로 둡니다. */}
+            <Image
+              src={latest.data.thumbnail}
+              alt={`${latest.data.title} 썸네일`}
+              width={1920}
+              height={1080}
+              sizes="(min-width: 768px) 40vw, 100vw"
+              // 테두리 없이 배경에 섞이도록 네 가장자리를 투명하게 흐리고, 다크 모드에서는 흰 배경이 페이지 배경(#1a1a1a)과 같은 색이 되도록 명암을 90%만 뒤집습니다.
+              className="h-auto w-full dark:hue-rotate-180 dark:invert-[.9] [mask-composite:intersect] [mask-image:linear-gradient(to_right,transparent,black_16px,black_calc(100%-16px),transparent),linear-gradient(to_bottom,transparent,black_16px,black_calc(100%-16px),transparent)]"
+              priority
+              unoptimized
+            />
+          </Link>
         </div>
       </div>
     </section>
