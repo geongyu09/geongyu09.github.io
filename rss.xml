@@ -4,7 +4,7 @@
         <title>건규의 블로그</title>
         <link>https://geongyu09.github.io</link>
         <description>프론트엔드 개발자 박건규가 React, 테스트 코드, 함수형 프로그래밍, 웹뷰를 공부하며 남긴 기록입니다.</description>
-        <lastBuildDate>Sun, 15 Nov 2026 05:30:55 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 06:44:46 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ko</language>
@@ -13,7 +13,7 @@
             <url>https://geongyu09.github.io/icon-512.png</url>
             <link>https://geongyu09.github.io</link>
         </image>
-        <copyright>All rights reserved 2026, 박건규</copyright>
+        <copyright>All rights reserved 2027, 박건규</copyright>
         <item>
             <title><![CDATA[[knot] Workers로 CSR의 한계를 넘어보자]]></title>
             <link>https://geongyu09.github.io/post/workersUserFeedback/</link>
