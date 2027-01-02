@@ -4,7 +4,7 @@
         <title>건규의 블로그</title>
         <link>https://geongyu09.github.io</link>
         <description>프론트엔드 개발자 박건규가 React, 테스트 코드, 함수형 프로그래밍, 웹뷰를 공부하며 남긴 기록입니다.</description>
-        <lastBuildDate>Fri, 01 Jan 2027 15:05:56 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 01:44:50 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ko</language>
@@ -14,6 +14,16 @@
             <link>https://geongyu09.github.io</link>
         </image>
         <copyright>All rights reserved 2027, 박건규</copyright>
+        <item>
+            <title><![CDATA[[회고] 따뜻한 2026년 연말을 보내며]]></title>
+            <link>https://geongyu09.github.io/post/remind2026/</link>
+            <guid isPermaLink="false">https://geongyu09.github.io/post/remind2026/</guid>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[2026년도를 되돌아보았습니다.]]></description>
+            <category>회고</category>
+            <category>2026</category>
+            <enclosure url="https://geongyu09.github.io/assets/blog/remind2026/thumbnail.webp" length="0" type="image/webp"/>
+        </item>
         <item>
             <title><![CDATA[[knot] Workers로 CSR의 한계를 넘어보자]]></title>
             <link>https://geongyu09.github.io/post/workersUserFeedback/</link>
@@ -145,7 +155,7 @@
             <category>소프트스킬</category>
             <category>자바스크립트</category>
             <category>AI</category>
-            <enclosure url="https://geongyu09.github.io/assets/blog/wootecoWeek2Review/thumbnail.webp" length="0" type="image/webp"/>
+            <enclosure url="https://geongyu09.github.io/assets/blog/wootecoWeek7And8Review/thumbnail.webp" length="0" type="image/webp"/>
         </item>
         <item>
             <title><![CDATA[Jest는 어떻게 import문을 mocking하는걸까? _3부]]></title>
@@ -172,7 +182,7 @@
             <category>회고</category>
             <category>우아한테크코스</category>
             <category>소프트스킬</category>
-            <enclosure url="https://geongyu09.github.io/assets/blog/wootecoWeek2Review/thumbnail.webp" length="0" type="image/webp"/>
+            <enclosure url="https://geongyu09.github.io/assets/blog/wootecoWeek5And6Review/thumbnail.webp" length="0" type="image/webp"/>
         </item>
         <item>
             <title><![CDATA[[회고] 우아한테크코스 3, 4주차 회고]]></title>
@@ -183,7 +193,7 @@
             <category>회고</category>
             <category>우아한테크코스</category>
             <category>functional-programing</category>
-            <enclosure url="https://geongyu09.github.io/assets/blog/wootecoWeek2Review/thumbnail.webp" length="0" type="image/webp"/>
+            <enclosure url="https://geongyu09.github.io/assets/blog/wootecoWeek3And4Review/thumbnail.webp" length="0" type="image/webp"/>
         </item>
         <item>
             <title><![CDATA[Jest는 어떻게 import문을 mocking하는걸까? 2부]]></title>
@@ -273,7 +283,7 @@
             <category>next.js</category>
             <category>library</category>
             <category>project</category>
-            <enclosure url="https://geongyu09.github.io/assets/blog/appLikeWeb/webAppComp.gif" length="0" type="image/gif"/>
+            <enclosure url="https://geongyu09.github.io/assets/blog/appLikeWeb/thumbnail.webp" length="0" type="image/webp"/>
         </item>
         <item>
             <title><![CDATA[웹뷰 브리지 라이브러리 개발 기록]]></title>
@@ -295,7 +305,7 @@
             <description><![CDATA[React를 사용해 SSR을 구현하는 방법에 대해 정리했습니다. CSR과 SSR의 차이점, React에서의 SSR 구현 방법, 그리고 간단한 카운터 기능을 가진 페이지를 SSR로 구현해보았습니다!]]></description>
             <category>react</category>
             <category>SSR</category>
-            <enclosure url="https://geongyu09.github.io/assets/blog/reactSsr/SSR결과.gif" length="0" type="image/gif"/>
+            <enclosure url="https://geongyu09.github.io/assets/blog/reactSsr/thumbnail.webp" length="0" type="image/webp"/>
         </item>
         <item>
             <title><![CDATA[CRA 없이 React 프로젝트 구성하기: 웹팩과 바벨 설정부터 SSR 준비까지]]></title>
@@ -308,7 +318,7 @@
             <category>babel</category>
             <category>typescript</category>
             <category>SSR</category>
-            <enclosure url="https://geongyu09.github.io/assets/blog/withoutWebpack/cra.png" length="0" type="image/png"/>
+            <enclosure url="https://geongyu09.github.io/assets/blog/withoutWebpack/thumbnail.webp" length="0" type="image/webp"/>
         </item>
         <item>
             <title><![CDATA[[회고] 2024 회고]]></title>
@@ -341,7 +351,7 @@
             <category>modal</category>
             <category>react</category>
             <category>개발일지</category>
-            <enclosure url="https://geongyu09.github.io/assets/blog/blogModal/image.png" length="0" type="image/png"/>
+            <enclosure url="https://geongyu09.github.io/assets/blog/blogModal/thumbnail.webp" length="0" type="image/webp"/>
         </item>
         <item>
             <title><![CDATA[[블로그] 블로그 마크다운]]></title>
@@ -352,7 +362,7 @@
             <category>markdown</category>
             <category>react-markdown</category>
             <category>개발일지</category>
-            <enclosure url="https://geongyu09.github.io/assets/blog/blogMarkdown/image.png" length="0" type="image/png"/>
+            <enclosure url="https://geongyu09.github.io/assets/blog/blogMarkdown/thumbnail.webp" length="0" type="image/webp"/>
         </item>
         <item>
             <title><![CDATA[[eeos] 테스트가 필요해 _ 3부]]></title>
@@ -421,7 +431,7 @@
             <category>next.js</category>
             <category>coding</category>
             <category>concept</category>
-            <enclosure url="https://geongyu09.github.io/assets/blog/blogStart/Untitled.png" length="0" type="image/png"/>
+            <enclosure url="https://geongyu09.github.io/assets/blog/blogStart/thumbnail.webp" length="0" type="image/webp"/>
         </item>
     </channel>
 </rss>
