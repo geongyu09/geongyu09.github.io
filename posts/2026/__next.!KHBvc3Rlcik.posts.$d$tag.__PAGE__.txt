@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:I[96052,["/_next/static/chunks/2b39pi_nri-9h.js","/_next/static/chunks/0-bo1z8dc7uf_.js","/_next/static/chunks/34iae2jfbhq_5.js","/_next/static/chunks/14mrh2-p_w84d.js","/_next/static/chunks/0th6pf_hj8dk1.js","/_next/static/chunks/1erofsd2o29uh.js"],"default"]
-7:I[97367,["/_next/static/chunks/2b39pi_nri-9h.js","/_next/static/chunks/0-bo1z8dc7uf_.js","/_next/static/chunks/34iae2jfbhq_5.js","/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
+2:I[96052,["/_next/static/chunks/2b39pi_nri-9h.js","/_next/static/chunks/0-bo1z8dc7uf_.js","/_next/static/chunks/1vyvlqppsbgfn.js","/_next/static/chunks/14mrh2-p_w84d.js","/_next/static/chunks/0eq678uughnsl.js","/_next/static/chunks/1erofsd2o29uh.js"],"default"]
+7:I[97367,["/_next/static/chunks/2b39pi_nri-9h.js","/_next/static/chunks/0-bo1z8dc7uf_.js","/_next/static/chunks/1vyvlqppsbgfn.js","/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
 8:"$Sreact.suspense"
-3:T121ae,
+3:T121a9,
 정말이지 따뜻한 연말을 보내고 있다. 요즘 슈퍼 엘니뇨 때문에 밖에 나갈 때는 패딩 대신 우산을 들고 나간다. 덕분에 우아한테크코스 교육 수금(?)이 끊긴 지금 자취방에 보일러를 틀지 않아도 된다는 안도감이 있지만 대신에 앞으로 어떤 폭풍이 몰아칠지, 이 온난화의 끝은 멸종이 될지 모르겠다. 아무튼 우아한테크코스 수료 기념으로 잠시 여유가 될 때 26년도 회고를 써보려고 한다.
 
 돌아보면 올해는 우아한테크코스에서 보낸 시간들이 정말 전부였다고 느낀다. 10개월 동안의 우아한테크코스 생활을 마치고 나니 너무 보람차다. 진짜 고생 너무나도 많았다. 진짜로..
@@ -232,7 +232,7 @@ SSR은 장점이 큰 거에 비해 딱히 단점이 떠오르지 않아서 무�
 
 ### 함께하고 싶은 사람이 분명해졌다
 
-우리 팀에는 끝까지 대화가 통하지 않았던 팀원이 한 명 있었다. 여기서는 A라고 부르겠다.
+우리 팀에는 끝까지 팀과 융화되지 못했던 팀원이 한 명 있었다. 여기서는 A라고 부르겠다.
 
 A와 이야기하면 매번 두서가 없었다. 무엇을 말하고 싶은지 정하지 않고 말을 꺼내다 보니 듣고 나면 "아 그렇구나, 그래서?" 싶은 순간이 정말 많아서 우리는 A가 하고 싶은 말이 무엇인지, 왜 꺼낸 말인지를 알아내려고 꼬리 질문을 끝도 없이 해야 했다.
 
@@ -472,8 +472,6 @@ AI가 대부분의 코드를 작성했더라도 개발자는 코드가 내부에
 
 면접 일정이 확정된 이후에는 면접을 보는 한 시간 반 동안 최고의 컨디션을 만들기 위해서 또 짧지만 최대한 밥 먹는 시간과 자고 일어나는 시간을 맞추고자 했다.
 
-…
-
 면접의 경우 제출한 과제 관련해서 대략 30분, 이력서 기반으로 30분 정도 진행됐다.
 
 꼬리질문은 막 그렇게 많은 편은 아니었다. 깊어봐야 2번 정도?
@@ -532,8 +530,8 @@ AI가 대부분의 코드를 작성했더라도 개발자는 코드가 내부에
 
 이 따뜻함의 끝은 종말일까?
 
-0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"CollectionPage\",\"@id\":\"https://geongyu09.github.io/posts/2026/\",\"url\":\"https://geongyu09.github.io/posts/2026/\",\"name\":\"#2026 글 목록\",\"description\":\"'2026' 태그가 달린 박건규의 기술 글 1편을 모았습니다.\",\"inLanguage\":\"ko-KR\",\"isPartOf\":{\"@id\":\"https://geongyu09.github.io/#website\"},\"about\":{\"@id\":\"https://geongyu09.github.io/#blog\"},\"mainEntity\":{\"@type\":\"ItemList\",\"numberOfItems\":1,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"url\":\"https://geongyu09.github.io/post/remind2026/\",\"name\":\"[회고] 따뜻한 2026년 연말을 보내며\"}]}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://geongyu09.github.io/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"글 목록\",\"item\":\"https://geongyu09.github.io/posts/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"#2026\",\"item\":\"https://geongyu09.github.io/posts/2026/\"}]}"}}],["$","$L2",null,{"posts":[{"data":{"title":"[회고] 따뜻한 2026년 연말을 보내며","thumbnail":"/assets/blog/remind2026/thumbnail.webp","description":"2026년도를 되돌아보았습니다.","date":"2026년 12월 18일","tags":"회고 2026","timeStamps":1797552000000},"slug":"remind2026","content":"$3"}],"totalCount":34,"allTags":["회고","2026","cloudflare-workers","notion","react","csr","사용자피드백","project","yarn-berry","pnp","node.js","commonjs","require","모듈시스템","패키지매니저","npm","node_modules","lockfile","opensource","suspensive","typescript","객체지향","컴포넌트설계","FACC","상태관리","우아한테크코스","아키텍처","백엔드","추상화","송곳원정대","functional-programing","프론트엔드","RxJS","자바스크립트","Claude-Code","LLM","에이전트","하네스","기술분석","소프트스킬","AI","jest","esm","babel","transpile","hoisting","mocking","test","node","vm","cjs","jest-runtime","module","test-code","TDD","페어프로그래밍","프롬프팅","webview","디버깅","devtools","CDP","react-native","2025","animation","next.js","library","SSR","webpack","2024","coding","concept","modal","개발일지","markdown","react-markdown","eeos","컴포넌트테스트","react-query","refactoring","cache"],"activeTag":"2026"}]],["$L4","$L5"],"$L6"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"0gfmI5vZ048jugVNCWs2K"}
-4:["$","script","script-0",{"src":"/_next/static/chunks/0th6pf_hj8dk1.js","async":true}]
+0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"CollectionPage\",\"@id\":\"https://geongyu09.github.io/posts/2026/\",\"url\":\"https://geongyu09.github.io/posts/2026/\",\"name\":\"#2026 글 목록\",\"description\":\"'2026' 태그가 달린 박건규의 기술 글 1편을 모았습니다.\",\"inLanguage\":\"ko-KR\",\"isPartOf\":{\"@id\":\"https://geongyu09.github.io/#website\"},\"about\":{\"@id\":\"https://geongyu09.github.io/#blog\"},\"mainEntity\":{\"@type\":\"ItemList\",\"numberOfItems\":1,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"url\":\"https://geongyu09.github.io/post/remind2026/\",\"name\":\"[회고] 따뜻한 2026년 연말을 보내며\"}]}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://geongyu09.github.io/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"글 목록\",\"item\":\"https://geongyu09.github.io/posts/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"#2026\",\"item\":\"https://geongyu09.github.io/posts/2026/\"}]}"}}],["$","$L2",null,{"posts":[{"data":{"title":"[회고] 따뜻한 2026년 연말을 보내며","thumbnail":"/assets/blog/remind2026/thumbnail.webp","description":"2026년도를 되돌아보았습니다.","date":"2026년 12월 18일","tags":"회고 2026","timeStamps":1797552000000},"slug":"remind2026","content":"$3"}],"totalCount":34,"allTags":["회고","2026","cloudflare-workers","notion","react","csr","사용자피드백","project","yarn-berry","pnp","node.js","commonjs","require","모듈시스템","패키지매니저","npm","node_modules","lockfile","opensource","suspensive","typescript","객체지향","컴포넌트설계","FACC","상태관리","우아한테크코스","아키텍처","백엔드","추상화","송곳원정대","functional-programing","프론트엔드","RxJS","자바스크립트","Claude-Code","LLM","에이전트","하네스","기술분석","소프트스킬","AI","jest","esm","babel","transpile","hoisting","mocking","test","node","vm","cjs","jest-runtime","module","test-code","TDD","페어프로그래밍","프롬프팅","webview","디버깅","devtools","CDP","react-native","2025","animation","next.js","library","SSR","webpack","2024","coding","concept","modal","개발일지","markdown","react-markdown","eeos","컴포넌트테스트","react-query","refactoring","cache"],"activeTag":"2026"}]],["$L4","$L5"],"$L6"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"oYjcGP3ZM1aykjjWmteoU"}
+4:["$","script","script-0",{"src":"/_next/static/chunks/0eq678uughnsl.js","async":true}]
 5:["$","script","script-1",{"src":"/_next/static/chunks/1erofsd2o29uh.js","async":true}]
 6:["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]
 9:null
